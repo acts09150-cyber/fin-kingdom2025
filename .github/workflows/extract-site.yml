@@ -1,0 +1,29 @@
+name: Extract initial site files
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract zip into repository root
+        run: |
+          set -e
+          test -f stock-calc-site.zip
+          unzip -q stock-calc-site.zip -d _tmp
+          cp -a _tmp/stock-calc-site/. ./
+          rm -rf _tmp stock-calc-site.zip .github/workflows/extract-site.yml
+      - name: Commit and push extracted files
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "feat: 주식계산랩 정적 사이트 초기 배포 (26개 파일)"
+          git push
