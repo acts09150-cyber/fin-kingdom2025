@@ -26,6 +26,7 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          
       - name: Update data/dividends.json (실패한 종목은 기존 값 유지)
         run: python3 scripts/update_dividends.py
 
