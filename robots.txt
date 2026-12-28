@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# 애드센스 크롤러 허용 (명시)
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+Sitemap: https://fin.kingdom2025.com/sitemap.xml

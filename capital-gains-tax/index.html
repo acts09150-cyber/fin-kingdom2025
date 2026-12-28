@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>해외주식 양도소득세 계산기 | 250만원 공제·손익통산 – 주식계산랩</title>
+  <meta name="description" content="한 해 해외주식 매매 손익을 합산해 양도소득세를 계산합니다. 기본공제 250만 원, 세율 22%, 손절 절세 시뮬레이션. 2026년 세법 기준.">
+  <link rel="canonical" href="https://fin.kingdom2025.com/capital-gains-tax/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="주식계산랩">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="해외주식 양도소득세 계산기 | 250만원 공제·손익통산">
+  <meta property="og:description" content="손익통산·250만 원 공제·22% 세율·손절 절세 시뮬레이션을 한 화면에서 계산합니다.">
+  <meta property="og:url" content="https://fin.kingdom2025.com/capital-gains-tax/">
+  <meta property="og:image" content="https://fin.kingdom2025.com/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="google-adsense-account" content="ca-pub-8675368228460145">
+  <!-- 검색 등록 소유확인 메타태그 (배포 후 발급값으로 교체)
+  <meta name="google-site-verification" content="">
+  <meta name="naver-site-verification" content=""> -->
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8675368228460145" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"해외주식 양도소득세 계산기","url":"https://fin.kingdom2025.com/capital-gains-tax/","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"description":"해외주식 매매 손익을 통산해 기본공제 250만 원·세율 22%로 양도소득세를 계산하고 손절 절세를 시뮬레이션합니다."}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"주식계산랩","item":"https://fin.kingdom2025.com/"},
+    {"@type":"ListItem","position":2,"name":"해외주식 양도소득세 계산기","item":"https://fin.kingdom2025.com/capital-gains-tax/"}
+  ]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"해외주식은 얼마부터 세금을 내나요?","acceptedAnswer":{"@type":"Answer","text":"한 해 해외주식 매매 손익을 통산한 금액에서 기본공제 250만 원을 뺀 과세표준에만 세금이 붙습니다. 양도소득금액이 250만 원 이하면 세금은 0원이지만, 과세표준이 0이거나 손실만 나도 다음 해 5월 확정신고 의무가 있습니다."}},
+    {"@type":"Question","name":"손익통산은 어디까지 되나요?","acceptedAnswer":{"@type":"Answer","text":"같은 해 매도한 해외주식(해외 상장 ETF 포함)의 이익과 손실을 모두 합산합니다. 대주주 상장주식·비상장주식 등 과세대상 국내주식과도 통산할 수 있지만, 일반 계좌에서 거래한 국내 상장주식(소액주주)의 손익은 통산할 수 없습니다. 손실은 다음 해로 이월되지 않습니다."}},
+    {"@type":"Question","name":"손절하면 세금이 얼마나 줄어드나요?","acceptedAnswer":{"@type":"Answer","text":"과세표준이 남아 있는 상태라면 손실 확정 금액의 22%(소득세 20% + 지방소득세 2%)만큼 세금이 줄어듭니다. 예를 들어 양도소득금액 2,000만 원에서 800만 원을 손절하면 세액은 385만 원에서 209만 원으로 176만 원 줄어듭니다. 다만 손익통산 후 250만 원 이하로 내려가면 그 부분은 절세 효과가 없습니다."}},
+    {"@type":"Question","name":"신고 기간과 가산세는 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"해외주식 양도소득세는 매도한 해의 다음 해 5월 1일~31일에 주소지 관할 세무서 또는 홈택스에서 확정신고합니다. 무신고 시 일반적으로 세액의 20%, 납부 지연 시 1일 0.022%의 가산세가 붙습니다. 2025년 귀속분(2026년 신고)은 5월 31일이 일요일이어서 6월 1일까지 연장됐습니다."}},
+    {"@type":"Question","name":"배당금·국내 상장 해외 ETF도 양도세 대상인가요?","acceptedAnswer":{"@type":"Answer","text":"해외주식 배당금은 양도소득이 아니라 배당소득(국내 추가 원천징수 없음, 금융소득 종합과세 대상)으로 과세되므로 양도세 신고 대상이 아닙니다. 국내 상장 해외지수 ETF의 매매차익·분배금은 배당소득으로 15.4% 과세되며 양도세 신고 대상이 아닙니다."}}
+  ]}
+  </script>
+</head>
+<body data-page="tax">
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/" aria-label="주식계산랩 홈">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 19v-7"/><path d="M10 19V5"/><path d="M15 19v-5"/><path d="M20 19V9"/></svg></span>
+      <span class="brand-text"><strong>주식계산랩</strong><span>fin.kingdom2025.com</span></span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="/dividend/">배당금·월배당</a>
+      <a href="/average-down/">물타기</a>
+      <a href="/capital-gains-tax/" aria-current="page">양도세</a>
+      <a href="/compound/">적립식 복리</a>
+      <a href="/about/">소개</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabs" aria-label="계산기 모음">
+  <div class="tabs-inner">
+    <a href="/dividend/">배당금·월배당</a>
+    <a href="/average-down/">물타기</a>
+    <a href="/capital-gains-tax/" aria-current="page">양도세</a>
+    <a href="/compound/">적립식 복리</a>
+  </div>
+</nav>
+<main id="main" class="page">
+  <div class="page-head">
+    <p class="kicker">Calculator 03 · Capital Gains Tax</p>
+    <h1>해외주식 양도소득세 계산기</h1>
+    <p class="lede">한 해 동안의 해외주식(해외 상장 ETF 포함) 매매 손익을 손익통산해 기본공제 250만 원, 세율 22%로 양도소득세를 계산하고, 연말 손절 절세 효과를 시뮬레이션합니다.</p>
+    <ul class="meta-badges">
+      <li class="is-strong">세법 기준 2026-12-28</li>
+      <li>최종 수정 2026-12-28</li>
+      <li>입력값 서버 전송 없음</li>
+    </ul>
+  </div>
+
+  <div class="ad-slot ad-exclude" data-ad="top">
+    <span class="ad-label">광고</span>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8675368228460145" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  </div>
+
+  <div class="calc-grid">
+    <form class="panel calc-card ad-exclude" id="tx-form" novalidate autocomplete="off">
+      <div class="panel-head">
+        <div>
+          <div class="panel-kicker">Input</div>
+          <h2 class="panel-title">연간 해외주식 손익</h2>
+        </div>
+        <div class="seg" role="group" aria-label="손익 입력 방식" id="tx-mode">
+          <button type="button" class="seg-btn is-active" data-value="simple" aria-pressed="true">간단 입력</button>
+          <button type="button" class="seg-btn" data-value="rows" aria-pressed="false">종목별 입력</button>
+        </div>
+      </div>
+
+      <div id="tx-simple-block">
+        <div class="chips" style="margin:0 0 10px" role="group" aria-label="손익 프리셋">
+          <button type="button" class="chip" data-tx-chip="g1000">이익 1,000만</button>
+          <button type="button" class="chip" data-tx-chip="g1000l500">이익 1,000만 · 손실 500만</button>
+          <button type="button" class="chip" data-tx-chip="g2000cut800">이익 2,000만 · 손절 800만</button>
+          <button type="button" class="chip" data-tx-chip="loss500">손실만 500만</button>
+        </div>
+        <div class="field">
+          <label class="field-label" for="tx-g">해외주식 이익 합계 <small>매도해서 확정된 이익</small></label>
+          <div class="input-wrap"><input id="tx-g" type="text" inputmode="decimal" data-decimals="0" data-num value="10000000" autocomplete="off"><span class="unit">원</span></div>
+          <p class="field-err" data-err="gains" hidden></p>
+        </div>
+        <div class="field">
+          <label class="field-label" for="tx-l">해외주식 손실 합계 <small>절댓값으로 입력</small></label>
+          <div class="input-wrap"><input id="tx-l" type="text" inputmode="decimal" data-decimals="0" data-num value="0" autocomplete="off"><span class="unit">원</span></div>
+          <p class="field-err" data-err="losses" hidden></p>
+        </div>
+      </div>
+
+      <div id="tx-rows-wrap" hidden>
+        <div class="table-wrap">
+          <table class="data-table tx-table">
+            <thead><tr><th>종목명</th><th class="num">매수금액(원)</th><th class="num">매도금액(원)</th><th class="num">수수료(원)</th><th class="num">손익</th><th></th></tr></thead>
+            <tbody id="tx-rows-body"></tbody>
+          </table>
+        </div>
+        <div class="rows-actions">
+          <button type="button" class="btn btn-sm" id="tx-add-row">+ 종목 추가</button>
+          <span>양도차익 = 매도금액 − 매수금액 − 수수료 · 최대 20행 · 환율은 대금 수령일(결제일)·지출일 기준환율로 환산한 원화 금액을 입력하세요.</span>
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="tx-dom">국내 과세대상 손익 <small>선택 · 대주주 상장주식·비상장주식 등</small></label>
+        <div class="input-wrap"><input id="tx-dom" type="text" inputmode="decimal" data-decimals="0" data-num placeholder="손익 (+/−)" autocomplete="off"><span class="unit">원</span></div>
+        <p class="field-err" data-err="dom" hidden></p>
+      </div>
+      <div class="field">
+        <label class="field-label" for="tx-used">이미 사용한 기본공제 <small>선택 · 0~2,500,000원</small></label>
+        <div class="input-wrap"><input id="tx-used" type="text" inputmode="decimal" data-decimals="0" data-num placeholder="0" autocomplete="off"><span class="unit">원</span></div>
+        <p class="field-err" data-err="used" hidden></p>
+      </div>
+      <div class="field">
+        <label class="field-label" for="tx-cut">추가 손절 평가손실 <small>선택 · 연말에 손실 확정할 금액</small></label>
+        <div class="input-wrap"><input id="tx-cut" type="text" inputmode="decimal" data-decimals="0" data-num placeholder="예: 8,000,000" autocomplete="off"><span class="unit">원</span></div>
+        <p class="field-err" data-err="cut" hidden></p>
+      </div>
+
+      <button type="submit" class="btn btn-primary">계산하기</button>
+      <p class="result-note" style="margin-top:8px">입력을 바꾸면 자동으로 다시 계산됩니다. 입력값은 이 브라우저 밖으로 나가지 않습니다.</p>
+    </form>
+
+    <div class="calc-side">
+      <section class="panel result-card ad-exclude is-empty" id="tx-result" aria-live="polite" aria-atomic="true">
+        <div class="result-head">
+          <span class="result-label" id="tx-res-label">총 납부 세액 (소득세 + 지방소득세)</span>
+          <span class="pill" id="tx-res-pill" hidden></span>
+        </div>
+        <div class="result-main" id="tx-res-main">값을 입력하면 자동으로 계산됩니다</div>
+        <p class="result-desc" id="tx-res-desc"></p>
+        <dl class="summary-list" id="tx-summary" hidden></dl>
+        <div class="result-extra" id="tx-cut-block" hidden>
+          <div class="extra-title">손절 절세 시뮬레이션</div>
+          <dl class="summary-list" id="tx-cut-body"></dl>
+        </div>
+        <div id="tx-rows-result" hidden></div>
+        <div class="notes" id="tx-msg" hidden></div>
+        <div class="result-actions">
+          <button type="button" class="btn btn-sm" id="tx-copy">결과 복사</button>
+          <button type="button" class="btn btn-sm" id="tx-share">공유</button>
+          <button type="button" class="btn btn-sm" id="tx-reset">초기화</button>
+        </div>
+        <p class="result-note">계산 결과는 참고용이며 투자 권유가 아닙니다. · 세법 기준 2026-12-28 · 입력값은 서버로 전송되지 않습니다.</p>
+      </section>
+      <div class="recent" id="tx-recent" hidden>
+        <div class="recent-head"><span class="recent-title">최근 계산</span><button type="button" class="recent-clear" id="tx-recent-clear">전체 삭제</button></div>
+        <div class="recent-list" id="tx-recent-list"></div>
+        <p class="recent-note">이 기기에만 저장됩니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <template id="tx-row-tpl">
+    <tr class="tx-row">
+      <td><input class="tx-row-name" type="text" placeholder="종목명" aria-label="종목명" autocomplete="off"></td>
+      <td><input class="tx-row-buy" type="text" inputmode="decimal" data-decimals="0" data-num placeholder="0" aria-label="매수금액(원)" autocomplete="off"></td>
+      <td><input class="tx-row-sell" type="text" inputmode="decimal" data-decimals="0" data-num placeholder="0" aria-label="매도금액(원)" autocomplete="off"></td>
+      <td><input class="tx-row-fee" type="text" inputmode="decimal" data-decimals="0" data-num placeholder="0" aria-label="수수료(원)" autocomplete="off"></td>
+      <td class="num tx-row-gain">—</td>
+      <td><button type="button" class="icon-btn tx-row-del" aria-label="행 삭제">×</button></td>
+    </tr>
+  </template>
+
+  <div class="ad-slot ad-exclude" data-ad="result-bottom">
+    <span class="ad-label">광고</span>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8675368228460145" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  </div>
+
+  <nav class="related" aria-label="다른 계산기">
+    <div class="section-head"><h2 class="section-title">다른 계산기</h2></div>
+    <div class="related-grid">
+      <a class="related-card" href="/dividend/"><span class="rc-kicker">01 · DIVIDEND</span><strong>배당금·월배당 계산기</strong><span>해외주식 배당금은 배당소득으로 과세됩니다. 세후 배당을 계산해 보세요.</span><span class="rc-go">열기 →</span></a>
+      <a class="related-card" href="/average-down/"><span class="rc-kicker">02 · AVERAGE DOWN</span><strong>물타기·목표 평단가 계산기</strong><span>손실 종목의 평단가를 낮출 때 필요한 수량·금액을 계산합니다.</span><span class="rc-go">열기 →</span></a>
+      <a class="related-card" href="/compound/"><span class="rc-kicker">04 · COMPOUND</span><strong>적립식 복리 계산기</strong><span>세후 재투자 가정으로 장기 성과를 시뮬레이션합니다.</span><span class="rc-go">열기 →</span></a>
+    </div>
+  </nav>
+
+  <article class="article">
+    <section>
+      <h2 id="guide">해외주식 양도소득세 계산 방법</h2>
+      <p>해외주식(해외 상장 ETF 포함)을 매도해 발생한 양도차익은 같은 해의 손익을 모두 합산(손익통산)한 뒤, 기본공제 250만 원을 빼고 남은 과세표준에 22%(소득세 20% + 개인지방소득세 2%)를 적용합니다. 국내 과세대상 주식과 합산해 기본공제는 연 1회만 적용됩니다.</p>
+      <pre class="formula">종목별 양도차익 = 매도금액(원화) − 매수금액(원화) − 필요경비(수수료)
+양도소득금액 G = max(0, Σ 양도차익 + 국내 과세대상 손익)
+기본공제       = min(2,500,000 − 이미 사용한 공제, G)
+과세표준 B     = max(0, G − (2,500,000 − 이미 사용한 공제))
+총 세액        = B × 22%   (소득세 20% + 지방소득세 2%)
+
+손절 후: G' = max(0, G − 손절액), B' = max(0, G' − 남은 공제), 절감 세액 = (B − B') × 22%</pre>
+      <p>양도가액은 대금을 받은 날(결제일), 취득가액은 대금을 지출한 날의 기준환율(재정환율)로 각각 원화 환산합니다(소득세법 시행규칙 §79). 그래서 같은 달러 수익이라도 환율이 올랐다면 원화 기준 양도차익이 커질 수 있습니다. 예를 들어 13,500,000원에 산 해외주식을 15,400,000원에 팔았다면 수수료를 빼기 전 양도차익은 1,900,000원이며, 기본공제 250만 원 이하이므로 이 거래만으로는 세금이 발생하지 않습니다.</p>
+      <p>손익통산 결과가 0원 이하(손실)여도 확정신고 대상입니다. 손실은 다음 해로 이월되지 않습니다. 대주주 상장주식·비상장주식 등 과세대상 국내주식과는 통산이 가능하지만, 일반 계좌에서 거래한 국내 상장주식(소액주주)의 손익은 통산할 수 없습니다.</p>
+    </section>
+
+    <div class="ad-slot ad-exclude" data-ad="in-article">
+      <span class="ad-label">광고</span>
+      <ins class="adsbygoogle" style="display:block; text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-8675368228460145" data-ad-slot="3333333333"></ins>
+    </div>
+
+    <section>
+      <h2>예시로 이해하기</h2>
+      <p>기본공제 250만 원을 전액 사용할 수 있다고 가정했을 때의 연간 손익별 세액입니다.</p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>이익 합계</th><th class="num">손실 합계</th><th class="num">양도소득금액</th><th class="num">과세표준</th><th class="num">총 세액 (22%)</th></tr></thead>
+          <tbody>
+            <tr><td>1,000만 원</td><td class="num">0</td><td class="num">1,000만 원</td><td class="num">750만 원</td><td class="num strong">1,650,000원</td></tr>
+            <tr><td>1,000만 원</td><td class="num">500만 원</td><td class="num">500만 원</td><td class="num">250만 원</td><td class="num strong">550,000원</td></tr>
+            <tr><td>2,000만 원</td><td class="num">0</td><td class="num">2,000만 원</td><td class="num">1,750만 원</td><td class="num strong">3,850,000원</td></tr>
+            <tr><td>3,000만 원</td><td class="num">0</td><td class="num">3,000만 원</td><td class="num">2,750만 원</td><td class="num strong">6,050,000원</td></tr>
+            <tr><td>0</td><td class="num">500만 원</td><td class="num">0</td><td class="num">0</td><td class="num strong">0원 (신고 의무)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>이익 2,000만 원이 있고 연말에 800만 원의 평가손실을 확정(손절)한다면, 과세표준은 1,750만 원에서 950만 원으로 줄고 세액은 385만 원에서 209만 원으로 176만 원 줄어듭니다.</p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>구분</th><th class="num">손절 전</th><th class="num">800만 원 손절 후</th></tr></thead>
+          <tbody>
+            <tr><td>양도소득금액</td><td class="num">20,000,000원</td><td class="num">12,000,000원</td></tr>
+            <tr><td>과세표준</td><td class="num">17,500,000원</td><td class="num">9,500,000원</td></tr>
+            <tr><td>총 세액 (22%)</td><td class="num">3,850,000원</td><td class="num strong">2,090,000원</td></tr>
+            <tr><td>절감 세액</td><td class="num">—</td><td class="num pos">1,760,000원</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>신고 전 확인할 점</h2>
+      <ul class="bullets">
+        <li><strong>신고 기간은 다음 해 5월 1일~31일.</strong> 주소지 관할 세무서 또는 홈택스에서 확정신고합니다. 2025년 귀속분(2026년 신고)은 5월 31일이 일요일이어서 6월 1일까지 연장됐고, 2026년 귀속분(2027년 신고)은 5월 1일~31일입니다.</li>
+        <li><strong>가산세.</strong> 무신고 시 일반적으로 세액의 20%, 납부 지연 시 1일 0.022%가 부과됩니다.</li>
+        <li><strong>과세표준 0·손실이어도 신고 의무가 있습니다.</strong> 손실은 이월공제되지 않으므로 그 해에 손실을 확정해 이익과 통산하는 것이 절세의 기본입니다.</li>
+        <li><strong>2026년 한시 RIA(국내시장복귀계좌) 특례.</strong> 2025-12-23 이전 보유 해외주식을 전용 계좌로 2026-12-31까지 매도하면 양도소득금액 일부를 공제합니다(12월 매도분 50%). 2026년 한시 제도로 2027년 신고에만 적용되며, 이 계산기에는 계산 로직을 넣지 않았습니다.</li>
+        <li><strong>배당금·국내 상장 해외지수 ETF.</strong> 해외주식 배당금은 배당소득으로 과세되어 양도세 신고 대상이 아니고, 국내 상장 해외지수 ETF의 매매차익·분배금은 배당소득으로 15.4% 과세됩니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>자주 묻는 질문</h2>
+      <div class="faq">
+        <details class="faq-item">
+          <summary>해외주식은 얼마부터 세금을 내나요?</summary>
+          <p>한 해 해외주식 매매 손익을 통산한 금액에서 기본공제 250만 원을 뺀 과세표준에만 세금이 붙습니다. 양도소득금액이 250만 원 이하면 세금은 0원이지만, 과세표준이 0이거나 손실만 나도 다음 해 5월 확정신고 의무가 있습니다.</p>
+        </details>
+        <details class="faq-item">
+          <summary>손익통산은 어디까지 되나요?</summary>
+          <p>같은 해 매도한 해외주식(해외 상장 ETF 포함)의 이익과 손실을 모두 합산합니다. 대주주 상장주식·비상장주식 등 과세대상 국내주식과도 통산할 수 있지만, 일반 계좌에서 거래한 국내 상장주식(소액주주)의 손익은 통산할 수 없습니다. 손실은 다음 해로 이월되지 않습니다.</p>
+        </details>
+        <details class="faq-item">
+          <summary>손절하면 세금이 얼마나 줄어드나요?</summary>
+          <p>과세표준이 남아 있는 상태라면 손실 확정 금액의 22%(소득세 20% + 지방소득세 2%)만큼 세금이 줄어듭니다. 예를 들어 양도소득금액 2,000만 원에서 800만 원을 손절하면 세액은 385만 원에서 209만 원으로 176만 원 줄어듭니다. 다만 손익통산 후 250만 원 이하로 내려가면 그 부분은 절세 효과가 없습니다.</p>
+        </details>
+        <details class="faq-item">
+          <summary>신고 기간과 가산세는 어떻게 되나요?</summary>
+          <p>해외주식 양도소득세는 매도한 해의 다음 해 5월 1일~31일에 주소지 관할 세무서 또는 홈택스에서 확정신고합니다. 무신고 시 일반적으로 세액의 20%, 납부 지연 시 1일 0.022%의 가산세가 붙습니다. 2025년 귀속분(2026년 신고)은 5월 31일이 일요일이어서 6월 1일까지 연장됐습니다.</p>
+        </details>
+        <details class="faq-item">
+          <summary>배당금·국내 상장 해외 ETF도 양도세 대상인가요?</summary>
+          <p>해외주식 배당금은 양도소득이 아니라 배당소득(국내 추가 원천징수 없음, 금융소득 종합과세 대상)으로 과세되므로 양도세 신고 대상이 아닙니다. 국내 상장 해외지수 ETF의 매매차익·분배금은 배당소득으로 15.4% 과세되며 양도세 신고 대상이 아닙니다.</p>
+        </details>
+      </div>
+    </section>
+
+    <section>
+      <h2>함께 보면 좋은 계산기</h2>
+      <div class="related-grid" style="margin-top:12px">
+        <a class="related-card" href="/dividend/"><strong>배당금·월배당 계산기</strong><span>해외주식 배당금의 세후 월배당을 계산합니다.</span><span class="rc-go">계산하기 →</span></a>
+        <a class="related-card" href="/average-down/"><strong>물타기·목표 평단가 계산기</strong><span>손실 종목의 평단가와 본전 회복률을 계산합니다.</span><span class="rc-go">계산하기 →</span></a>
+        <a class="related-card" href="/compound/"><strong>적립식 복리 계산기</strong><span>실현 손익을 재투자한다고 가정한 장기 성장을 시뮬레이션합니다.</span><span class="rc-go">계산하기 →</span></a>
+      </div>
+    </section>
+
+    <section>
+      <h2>출처 · 기준일</h2>
+      <ul class="sources">
+        <li>KB증권 — 해외주식 양도소득세 22%·250만 원·손익통산·5월 신고 안내(2026-12-23): <a href="https://blog.kbsec.com/해외주식/양도세-250만원-공제-신고/" rel="nofollow noopener" target="_blank">blog.kbsec.com</a></li>
+        <li>세무사 칼럼 — 2026년 해외주식 양도세 정리(2026-11-15): <a href="https://vitamintax.co.kr/38" rel="nofollow noopener" target="_blank">vitamintax.co.kr</a></li>
+        <li>한국경제 — 해외주식 양도세 절세·연말 결제일 기준(2026-12-27): <a href="https://www.hankyung.com/article/2026122736816" rel="nofollow noopener" target="_blank">hankyung.com</a></li>
+      </ul>
+      <p class="article-meta-line">최초 작성 2026-12-28 · 최종 수정 2026-12-28 · 세법 기준 2026-12-28</p>
+      <div class="disclaimer-box">본 계산기는 2026년 12월 기준 세법(소득세법·지방세법·조세특례제한법·한미 조세조약)을 단순화한 것입니다. 실제 세액은 결제일 환율, 증권사 수수료, 금융소득 종합과세, 고배당기업 분리과세 선택, 외국납부세액공제, 감면·특례 적용 여부에 따라 달라질 수 있습니다. 신고 의무와 세액은 홈택스 또는 세무 전문가로 최종 확인하세요.</div>
+    </section>
+  </article>
+
+  <div class="ad-slot ad-exclude" data-ad="bottom-multiplex">
+    <span class="ad-label">광고</span>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8675368228460145" data-ad-slot="4444444444" data-ad-format="autorelaxed"></ins>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">주식계산랩 <span>주식 투자 계산기 허브</span></div>
+      <nav class="footer-links" aria-label="사이트 안내">
+        <a href="/about/">소개</a>
+        <a href="/privacy/">개인정보처리방침</a>
+        <a href="/disclaimer/">면책조항</a>
+        <a href="/contact/">문의</a>
+      </nav>
+    </div>
+    <p class="footer-disclaimer">이 사이트의 계산기와 콘텐츠는 입력한 수치로 산출한 참고용 정보이며, 투자 권유·자문 또는 세무·법률 자문이 아닙니다. 세율·수수료·환율·제도는 시점과 계좌·증권사에 따라 달라질 수 있으므로 실제 거래·신고 전에 국세청, 금융감독원, 한국거래소, 증권사 및 세무 전문가의 안내를 확인하시기 바랍니다. 투자에는 원금 손실 위험이 있으며, 과거의 수익률이 미래의 수익을 보장하지 않습니다.</p>
+    <p class="footer-copy">© 2026 주식계산랩 · 세법 기준 2026-12-28 · fin.kingdom2025.com</p>
+  </div>
+</footer>
+<script src="/assets/js/rates.js"></script>
+<script src="/assets/js/common.js"></script>
+<script src="/assets/js/calculators.js"></script>
+</body>
+</html>

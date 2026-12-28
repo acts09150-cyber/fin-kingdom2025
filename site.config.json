@@ -1,0 +1,14 @@
+{
+  "brand": "주식계산랩",
+  "baseUrl": "https://fin.kingdom2025.com",
+  "contactEmail": "contact@example.com",
+  "adsense": {
+    "client": "ca-pub-8675368228460145",
+    "slots": {
+      "top": "1111111111",
+      "result-bottom": "2222222222",
+      "in-article": "3333333333",
+      "bottom-multiplex": "4444444444"
+    }
+  }
+}

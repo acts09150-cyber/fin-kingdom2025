@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>소개 | 주식계산랩</title>
+  <meta name="description" content="주식계산랩은 주식 투자에 필요한 계산기 4종을 무료로 제공하는 도구형 사이트입니다. 운영자, 계산 방식·검증, 데이터 출처, 오류 신고 창구를 안내합니다.">
+  <link rel="canonical" href="https://fin.kingdom2025.com/about/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="주식계산랩">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="소개 | 주식계산랩">
+  <meta property="og:description" content="주식 계산기 허브 주식계산랩의 운영 원칙과 계산 검증 방식, 데이터 출처를 안내합니다.">
+  <meta property="og:url" content="https://fin.kingdom2025.com/about/">
+  <meta property="og:image" content="https://fin.kingdom2025.com/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="google-adsense-account" content="ca-pub-8675368228460145">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8675368228460145" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"AboutPage","name":"소개","url":"https://fin.kingdom2025.com/about/","inLanguage":"ko-KR","description":"주식계산랩의 운영 원칙·계산 검증·데이터 출처"}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"주식계산랩","item":"https://fin.kingdom2025.com/"},
+    {"@type":"ListItem","position":2,"name":"소개","item":"https://fin.kingdom2025.com/about/"}
+  ]}
+  </script>
+</head>
+<body data-page="about">
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/" aria-label="주식계산랩 홈">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 19v-7"/><path d="M10 19V5"/><path d="M15 19v-5"/><path d="M20 19V9"/></svg></span>
+      <span class="brand-text"><strong>주식계산랩</strong><span>fin.kingdom2025.com</span></span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="/dividend/">배당금·월배당</a>
+      <a href="/average-down/">물타기</a>
+      <a href="/capital-gains-tax/">양도세</a>
+      <a href="/compound/">적립식 복리</a>
+      <a href="/about/" aria-current="page">소개</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabs" aria-label="계산기 모음">
+  <div class="tabs-inner">
+    <a href="/dividend/">배당금·월배당</a>
+    <a href="/average-down/">물타기</a>
+    <a href="/capital-gains-tax/">양도세</a>
+    <a href="/compound/">적립식 복리</a>
+  </div>
+</nav>
+<main id="main" class="page page-narrow">
+  <div class="page-head">
+    <p class="kicker">About</p>
+    <h1>소개</h1>
+    <p class="lede">주식계산랩은 배당금, 물타기 평단가, 해외주식 양도소득세, 적립식 복리 — 주식 투자에 필요한 계산기를 한곳에 모은 도구형 사이트입니다. 화려한 기능보다 숫자가 정확하고 기준이 분명한 계산기를 지향합니다.</p>
+    <ul class="meta-badges">
+      <li class="is-strong">최종 수정 2026-12-28</li>
+      <li>세법 기준 2026-12-28</li>
+    </ul>
+  </div>
+
+  <article class="legal">
+    <h2>운영자</h2>
+    <p>주식계산랩은 개인 투자자이자 도구 제작자인 운영자가 직접 계산식을 설계하고 공식 자료와 대조해 만든 무료 계산기 모음입니다. 특정 종목이나 금융 상품을 추천하지 않으며, 증권사·운용사로부터 보수를 받고 특정 상품을 홍보하지 않습니다.</p>
+
+    <h2>계산 방식과 검증</h2>
+    <p>모든 계산은 이용자의 브라우저에서만 이루어지는 순수 산수이며, 세율·상수는 <code>assets/js/rates.js</code> 한 파일에서 관리합니다. 세법이 개정되면 이 파일의 기준일과 값을 갱신합니다.</p>
+    <p>계산식은 기획 단계에서 만든 검증 테스트 벡터 20개로 자동 검증하며, 실제 사이트의 계산 코드를 그대로 불러 실행합니다. 대표 결과는 다음과 같습니다(원시값 기준, 허용 오차 ±1원/±0.01%).</p>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>구분</th><th>입력</th><th>검증 결과</th></tr></thead>
+        <tbody>
+          <tr><td>물타기</td><td>100주 @75,000원 + 100주 @60,000원, 수수료 0.015%</td><td>새 평단가 67,504.5원 · 총원금 13,500,900원 · −9.994%</td></tr>
+          <tr><td>물타기 역산</td><td>목표 평단가 65,000원</td><td>201주 · 12,061,809원 · 매수 후 평단 64,989.4원</td></tr>
+          <tr><td>배당금(국내)</td><td>1억 원 · 배당률 3.5%</td><td>세금 539,000원 · 세후 2,961,000원 · 월 246,750원</td></tr>
+          <tr><td>배당금(미국)</td><td>1억 원 · 배당률 3.5%</td><td>세금 525,000원 · 세후 2,975,000원 · 월 247,916.67원</td></tr>
+          <tr><td>양도소득세</td><td>이익 1,000만 원 · 손실 500만 원</td><td>양도소득금액 500만 원 · 과세표준 250만 원 · 세액 550,000원</td></tr>
+          <tr><td>손절 절세</td><td>이익 2,000만 원 · 손절 800만 원</td><td>3,850,000원 → 2,090,000원 · 절감 1,760,000원</td></tr>
+          <tr><td>적립식 복리</td><td>월 50만 원 · 연 7% · 10년 (월말)</td><td>85,525,865.63원 · 원금 6,000만 원 · 수익 25,525,865.63원</td></tr>
+          <tr><td>복리 역산</td><td>목표 1억 원 · 연 7% · 10년</td><td>월 584,618.46원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>20개 전체 테스트는 사이트 저장소의 <code>tests/verify_vectors.mjs</code>에 있으며, <code>node tests/verify_vectors.mjs</code>로 언제든 다시 실행할 수 있습니다.</p>
+
+    <h2>배당 데이터</h2>
+    <p>배당금 계산기의 '오늘의 인기 배당주 프리셋'과 허브의 '인기 배당주 TOP 5'는 한국·미국 배당주·ETF 14종의 최신 종가와 최근 12개월 배당 지급 이력을 Yahoo Finance Chart API(v8)에서 받아 <code>data/dividends.json</code>에 저장한 것입니다. GitHub Actions가 매일 자동으로 갱신하며, 개별 종목 조회가 실패하면 직전의 유효값을 그대로 유지합니다. 배당수익률은 최근 12개월 실지급 배당 기준으로 미래 배당을 보장하지 않으며, 종목 추천이 아닙니다.</p>
+
+    <h2>편집 원칙</h2>
+    <ul>
+      <li>투자 권유, 종목 추천, 수익 보장 표현을 쓰지 않습니다.</li>
+      <li>모든 계산기와 안내 문구에 세법 기준일과 최종 수정일을 표시합니다.</li>
+      <li>계산 결과는 입력한 수치에 대한 산수 결과이며, 실제 세액·수익과 다를 수 있음을 명시합니다.</li>
+      <li>입력값은 서버로 전송하지 않으며, 최근 계산 3건만 이 기기의 브라우저 저장소에 남깁니다.</li>
+    </ul>
+
+    <h2>오류 신고 · 문의</h2>
+    <p>계산 결과가 공식 자료와 다르거나 안내 문구의 오류를 발견하신 경우 <a href="/contact/">문의 페이지</a>의 이메일로 알려 주세요. 확인 후 계산식과 안내를 수정하고 이 페이지의 최종 수정일을 갱신합니다.</p>
+
+    <h2>광고 고지</h2>
+    <p>본 사이트는 Google AdSense 광고를 통해 운영 비용을 충당합니다. 광고는 계산기 입력·결과 카드와 분리된 영역에만 배치하며, 광고 수익이 계산 결과나 콘텐츠 평가에 영향을 주지 않습니다. 자세한 내용은 <a href="/disclaimer/">면책조항</a>과 <a href="/privacy/">개인정보처리방침</a>을 참고하세요.</p>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">주식계산랩 <span>주식 투자 계산기 허브</span></div>
+      <nav class="footer-links" aria-label="사이트 안내">
+        <a href="/about/">소개</a>
+        <a href="/privacy/">개인정보처리방침</a>
+        <a href="/disclaimer/">면책조항</a>
+        <a href="/contact/">문의</a>
+      </nav>
+    </div>
+    <p class="footer-disclaimer">이 사이트의 계산기와 콘텐츠는 입력한 수치로 산출한 참고용 정보이며, 투자 권유·자문 또는 세무·법률 자문이 아닙니다. 세율·수수료·환율·제도는 시점과 계좌·증권사에 따라 달라질 수 있으므로 실제 거래·신고 전에 국세청, 금융감독원, 한국거래소, 증권사 및 세무 전문가의 안내를 확인하시기 바랍니다. 투자에는 원금 손실 위험이 있으며, 과거의 수익률이 미래의 수익을 보장하지 않습니다.</p>
+    <p class="footer-copy">© 2026 주식계산랩 · 세법 기준 2026-12-28 · fin.kingdom2025.com</p>
+  </div>
+</footer>
+<script src="/assets/js/common.js"></script>
+</body>
+</html>

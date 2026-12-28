@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>배당금 계산기 | 세후 월배당·목표 월배당 필요자금 – 주식계산랩</title>
+  <meta name="description" content="투자금과 배당률로 세후 월배당금을 계산합니다. 국내 배당소득세 15.4%, 미국주식 원천징수 15% 반영, 월 100만 원 배당에 필요한 투자금 역산. 오늘의 인기 배당주 프리셋 제공.">
+  <link rel="canonical" href="https://fin.kingdom2025.com/dividend/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="주식계산랩">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="배당금 계산기 | 세후 월배당·목표 월배당 필요자금">
+  <meta property="og:description" content="국내 15.4%·미국 15% 원천징수 반영 세후 월배당과 목표 월배당에 필요한 투자금을 계산합니다.">
+  <meta property="og:url" content="https://fin.kingdom2025.com/dividend/">
+  <meta property="og:image" content="https://fin.kingdom2025.com/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="google-adsense-account" content="ca-pub-8675368228460145">
+  <!-- 검색 등록 소유확인 메타태그 (배포 후 발급값으로 교체)
+  <meta name="google-site-verification" content="">
+  <meta name="naver-site-verification" content=""> -->
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8675368228460145" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"배당금 계산기 (세후 월배당)","url":"https://fin.kingdom2025.com/dividend/","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"description":"투자금과 배당률로 국내 15.4%·미국 15% 세후 월배당을 계산하고 목표 월배당에 필요한 투자금을 역산합니다."}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"주식계산랩","item":"https://fin.kingdom2025.com/"},
+    {"@type":"ListItem","position":2,"name":"배당금 계산기","item":"https://fin.kingdom2025.com/dividend/"}
+  ]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"배당소득세 15.4%는 어떻게 구성되나요?","acceptedAnswer":{"@type":"Answer","text":"국내 주식·ETF 배당금에는 소득세 14%와 지방소득세 1.4%를 합친 15.4%가 지급 시점에 원천징수됩니다. 이자·배당을 합한 금융소득이 연 2,000만 원을 넘으면 금융소득 종합과세 대상이 되어 다른 소득과 합산해 6~45%의 세율로 다시 정산합니다."}},
+    {"@type":"Question","name":"미국주식 배당금은 세금을 두 번 내나요?","acceptedAnswer":{"@type":"Answer","text":"한미 조세조약에 따라 미국에서 15%를 원천징수한 뒤 입금됩니다. 미국 세율 15%가 국내 원천징수 소득세율 14%보다 높아 국내 추가 원천징수는 없습니다(소득세법 §129④). 다만 금융소득이 연 2,000만 원을 넘으면 종합소득세 신고에서 외국납부세액공제를 적용합니다."}},
+    {"@type":"Question","name":"월 100만 원 배당을 받으려면 얼마가 필요한가요?","acceptedAnswer":{"@type":"Answer","text":"배당률 3.5% 기준으로 국내 배당(세율 15.4%)은 약 4억 527만 원, 미국 배당(세율 15%)은 약 4억 337만 원이 필요합니다. 필요 투자금 = (목표 월배당 × 12) ÷ (배당률 × (1 − 세율))로 계산하며, 배당률이 높을수록 필요한 투자금은 줄어듭니다."}},
+    {"@type":"Question","name":"금융소득 2,000만 원을 넘으면 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"이자와 배당을 합친 금융소득이 연 2,000만 원을 초과하면 금융소득 종합과세 대상이 됩니다. 다른 종합소득과 합산해 6~45% 세율(+지방소득세)로 과세되고, 이미 원천징수한 세액은 기납부세액으로 차감합니다. 2026년부터는 요건을 갖춘 고배당기업 배당금에 대해 14~30%의 분리과세를 신청서 제출로 선택할 수 있습니다."}},
+    {"@type":"Question","name":"ISA·연금저축에서는 세금이 다른가요?","acceptedAnswer":{"@type":"Answer","text":"ISA는 계좌 내 운용 소득을 과세이연하고 인출 시 저율로 과세하며, 국내 상장 상품이 대상입니다. 연금저축·IRP는 적립 시 세액공제를 받고 연금 수령 시 연금소득세(3.3~5.5%)로 과세됩니다. 계산기의 '세율 직접 입력'에 0% 등 원하는 세율을 넣어 비교해 볼 수 있으며, 과세이연일 뿐 인출 시 과세가 있다는 점을 기억하세요."}}
+  ]}
+  </script>
+</head>
+<body data-page="dividend">
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/" aria-label="주식계산랩 홈">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 19v-7"/><path d="M10 19V5"/><path d="M15 19v-5"/><path d="M20 19V9"/></svg></span>
+      <span class="brand-text"><strong>주식계산랩</strong><span>fin.kingdom2025.com</span></span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="/dividend/" aria-current="page">배당금·월배당</a>
+      <a href="/average-down/">물타기</a>
+      <a href="/capital-gains-tax/">양도세</a>
+      <a href="/compound/">적립식 복리</a>
+      <a href="/about/">소개</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabs" aria-label="계산기 모음">
+  <div class="tabs-inner">
+    <a href="/dividend/" aria-current="page">배당금·월배당</a>
+    <a href="/average-down/">물타기</a>
+    <a href="/capital-gains-tax/">양도세</a>
+    <a href="/compound/">적립식 복리</a>
+  </div>
+</nav>
+<main id="main" class="page">
+  <div class="page-head">
+    <p class="kicker">Calculator 01 · Dividend</p>
+    <h1>배당금 계산기 (세후 월배당)</h1>
+    <p class="lede">투자금과 배당률을 입력하면 국내 15.4%·미국 15% 원천징수를 반영한 세후 월배당금을 계산합니다. 오늘의 인기 배당주 프리셋을 누르면 자동 입력되고, 목표 월배당에 필요한 투자금도 역산합니다.</p>
+    <ul class="meta-badges">
+      <li class="is-strong">세법 기준 2026-12-28</li>
+      <li>최종 수정 2026-12-28</li>
+      <li>입력값 서버 전송 없음</li>
+      <li>배당 데이터 매일 자동 갱신</li>
+    </ul>
+  </div>
+
+  <div class="ad-slot ad-exclude" data-ad="top">
+    <span class="ad-label">광고</span>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8675368228460145" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  </div>
+
+  <section class="preset-card ad-exclude" id="dv-presets-wrap" aria-labelledby="dv-preset-title">
+    <div class="preset-head">
+      <div>
+        <div class="panel-kicker">Dividend Watch</div>
+        <h2 id="dv-preset-title">오늘의 인기 배당주 프리셋</h2>
+        <p class="sub" id="dv-updated">배당 데이터 불러오는 중…</p>
+      </div>
+      <div class="seg" role="group" aria-label="프리셋 정렬" id="dv-sort">
+        <button type="button" class="seg-btn is-active" data-value="popular" aria-pressed="true">인기순</button>
+        <button type="button" class="seg-btn" data-value="yield" aria-pressed="false">배당수익률순</button>
+      </div>
+    </div>
+    <div class="preset-chips" id="dv-presets" role="group" aria-label="인기 배당주 프리셋 — 누르면 아래 계산기에 자동 입력됩니다"></div>
+    <div class="preset-status" id="dv-preset-status" hidden>
+      <span id="dv-preset-name"></span>
+      <button type="button" class="preset-clear" id="dv-preset-clear">프리셋 해제</button>
+    </div>
+    <details class="preset-details">
+      <summary>전체 순위표 보기 — 순위 · 현재가 · 배당수익률 · 예상 월배당 · 주기</summary>
+      <div class="table-wrap">
+        <table class="data-table preset-table">
+          <thead>
+            <tr><th class="num">순위</th><th>종목</th><th class="num">현재가</th><th class="num">배당수익률</th><th class="num">예상 월배당<br>(1,000만 원)</th><th>주기</th><th class="num">최근 배당락</th></tr>
+          </thead>
+          <tbody id="dv-preset-table"></tbody>
+        </table>
+      </div>
+      <p class="caption">배당수익률 = 최근 12개월 주당 배당금 합계 ÷ 최신 종가 × 100(세전). 예상 월배당 = 1,000만 원 투자 × 배당수익률 × (1 − 원천징수세율) ÷ 12(국내 15.4% / 미국 15%). 종목 추천이 아닌 계산 편의용 참고 데이터이며 매일 자동으로 갱신됩니다.</p>
+    </details>
+  </section>
+
+  <div class="calc-grid">
+    <form class="panel calc-card ad-exclude" id="dv-form" novalidate autocomplete="off">
+      <div class="panel-head">
+        <div>
+          <div class="panel-kicker">Input</div>
+          <h2 class="panel-title">투자금 · 배당 조건</h2>
+        </div>
+        <div class="seg" role="group" aria-label="시장 선택" id="dv-market">
+          <button type="button" class="seg-btn is-active" data-value="kr" aria-pressed="true">국내주식</button>
+          <button type="button" class="seg-btn" data-value="us" aria-pressed="false">미국주식</button>
+        </div>
+      </div>
+
+      <div class="chips" style="margin:0 0 10px">
+        <span class="chip-label">배당률</span>
+        <button type="button" class="chip" data-dv-chip="yield-3">3%</button>
+        <button type="button" class="chip" data-dv-chip="yield-4">4%</button>
+        <button type="button" class="chip" data-dv-chip="yield-5">5%</button>
+        <span class="chip-label" style="margin-left:8px">목표 월배당</span>
+        <button type="button" class="chip" data-dv-chip="goal-500000">50만 원</button>
+        <button type="button" class="chip" data-dv-chip="goal-1000000">100만 원</button>
+        <button type="button" class="chip" data-dv-chip="goal-2000000">200만 원</button>
+      </div>
+
+      <div class="field">
+        <span class="field-label">투자 방식</span>
+        <div class="seg" role="group" aria-label="투자 방식" id="dv-mode">
+          <button type="button" class="seg-btn is-active" data-value="amount" aria-pressed="true">투자금</button>
+          <button type="button" class="seg-btn" data-value="shares" aria-pressed="false">수량×주가</button>
+        </div>
+      </div>
+
+      <div class="field" id="dv-inv-field">
+        <label class="field-label" for="dv-inv">투자금</label>
+        <div class="input-wrap"><input id="dv-inv" type="text" inputmode="decimal" data-decimals="0" data-num value="100000000" autocomplete="off"><span class="unit js-ccy">원</span></div>
+        <p class="field-err" data-err="inv" hidden></p>
+      </div>
+      <div class="field" id="dv-qty-field" hidden>
+        <label class="field-label" for="dv-qty">보유 수량</label>
+        <div class="input-wrap"><input id="dv-qty" type="text" inputmode="decimal" data-decimals="2" data-num placeholder="예: 1,000" autocomplete="off"><span class="unit">주</span></div>
+      </div>
+      <div class="field" id="dv-price-field">
+        <label class="field-label" for="dv-price">주가 <small>선택 · 주당 배당금 입력 시 필요</small></label>
+        <div class="input-wrap"><input id="dv-price" type="text" inputmode="decimal" data-decimals="0" data-num placeholder="예: 75,000" autocomplete="off"><span class="unit js-ccy">원</span></div>
+        <p class="field-err" data-err="price" hidden></p>
+      </div>
+      <div class="field">
+        <label class="field-label" for="dv-y">배당률 <small>연 기준, %</small></label>
+        <div class="input-wrap"><input id="dv-y" type="text" inputmode="decimal" data-decimals="2" data-num value="3.5" autocomplete="off"><span class="unit">%</span></div>
+        <p class="field-err" data-err="y" hidden></p>
+      </div>
+      <div class="field">
+        <label class="field-label" for="dv-dps">주당 배당금 <small>선택 · 연간, 입력 시 배당률 대신 사용</small></label>
+        <div class="input-wrap"><input id="dv-dps" type="text" inputmode="decimal" data-decimals="4" data-num placeholder="예: 1,300" autocomplete="off"><span class="unit js-ccy">원</span></div>
+        <p class="field-err" data-err="dps" hidden></p>
+      </div>
+      <div class="field">
+        <label class="field-label" for="dv-cyc">지급 주기</label>
+        <select class="select" id="dv-cyc">
+          <option value="4" selected>분기 (연 4회)</option>
+          <option value="12">매월 (연 12회)</option>
+          <option value="2">반기 (연 2회)</option>
+          <option value="1">연 1회</option>
+        </select>
+      </div>
+      <div class="field">
+        <label class="field-label" for="dv-goal">목표 월배당 <small>선택 · 세후 기준</small></label>
+        <div class="input-wrap"><input id="dv-goal" type="text" inputmode="decimal" data-decimals="0" data-num placeholder="예: 1,000,000" autocomplete="off"><span class="unit js-ccy">원</span></div>
+      </div>
+
+      <details class="sub-block">
+        <summary>고급 입력 <small>세율 직접 입력 (ISA·연금저축 등)</small></summary>
+        <div class="sub-block-body">
+          <div class="field">
+            <label class="field-label" for="dv-tax">세율 <small>비우면 국내 15.4% · 미국 15% 자동 적용</small></label>
+            <div class="input-wrap"><input id="dv-tax" type="text" inputmode="decimal" data-decimals="2" data-num placeholder="기본 15.4" autocomplete="off"><span class="unit">%</span></div>
+            <p class="field-err" data-err="tax" hidden></p>
+          </div>
+        </div>
+      </details>
+
+      <button type="submit" class="btn btn-primary">계산하기</button>
+      <p class="result-note" style="margin-top:8px">입력을 바꾸면 자동으로 다시 계산됩니다. 입력값은 이 브라우저 밖으로 나가지 않습니다.</p>
+    </form>
+
+    <div class="calc-side">
+      <section class="panel result-card ad-exclude is-empty" id="dv-result" aria-live="polite" aria-atomic="true">
+        <div class="result-head">
+          <span class="result-label" id="dv-res-label">월 세후 배당금 (평균)</span>
+          <span class="pill" id="dv-res-pill" hidden></span>
+        </div>
+        <div class="result-main" id="dv-res-main">값을 입력하면 자동으로 계산됩니다</div>
+        <p class="result-desc" id="dv-res-desc"></p>
+        <div class="bars" id="dv-bars" hidden></div>
+        <dl class="summary-list" id="dv-summary" hidden></dl>
+        <div class="result-extra" id="dv-goal-block" hidden>
+          <div class="extra-title">목표 월배당에 필요한 투자금</div>
+          <p class="extra-msg" id="dv-goal-msg" hidden></p>
+          <dl class="summary-list" id="dv-goal-body" hidden></dl>
+        </div>
+        <div class="notes" id="dv-msg" hidden></div>
+        <div class="result-actions">
+          <button type="button" class="btn btn-sm" id="dv-copy">결과 복사</button>
+          <button type="button" class="btn btn-sm" id="dv-share">공유</button>
+          <button type="button" class="btn btn-sm" id="dv-reset">초기화</button>
+        </div>
+        <p class="result-note">계산 결과는 참고용이며 투자 권유가 아닙니다. · 세법 기준 2026-12-28 · 입력값은 서버로 전송되지 않습니다.</p>
+      </section>
+      <div class="recent" id="dv-recent" hidden>
+        <div class="recent-head"><span class="recent-title">최근 계산</span><button type="button" class="recent-clear" id="dv-recent-clear">전체 삭제</button></div>
+        <div class="recent-list" id="dv-recent-list"></div>
+        <p class="recent-note">이 기기에만 저장됩니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="ad-slot ad-exclude" data-ad="result-bottom">
+    <span class="ad-label">광고</span>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8675368228460145" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  </div>
+
+  <nav class="related" aria-label="다른 계산기">
+    <div class="section-head"><h2 class="section-title">다른 계산기</h2></div>
+    <div class="related-grid">
+      <a class="related-card" href="/average-down/"><span class="rc-kicker">02 · AVERAGE DOWN</span><strong>물타기·목표 평단가 계산기</strong><span>새 평단가와 목표 평단가까지 필요한 수량·금액을 계산합니다.</span><span class="rc-go">열기 →</span></a>
+      <a class="related-card" href="/capital-gains-tax/"><span class="rc-kicker">03 · CAPITAL GAINS TAX</span><strong>해외주식 양도소득세 계산기</strong><span>손익통산·250만 원 공제·22% 세액과 손절 절세를 계산합니다.</span><span class="rc-go">열기 →</span></a>
+      <a class="related-card" href="/compound/"><span class="rc-kicker">04 · COMPOUND</span><strong>적립식 복리 계산기</strong><span>배당 재투자를 가정한 장기 복리 성장을 시뮬레이션합니다.</span><span class="rc-go">열기 →</span></a>
+    </div>
+  </nav>
+
+  <article class="article">
+    <section>
+      <h2 id="guide">배당금 세후 계산 방법</h2>
+      <p>배당금 계산기는 투자금과 배당률(또는 주당 배당금)을 입력해 연간·월간 세후 배당금을 산출합니다. 국내 주식·ETF는 배당소득세 15.4%(소득세 14% + 지방소득세 1.4%), 미국 주식·ETF는 한미 조세조약에 따른 현지 원천징수 15%를 적용합니다. 지급 주기를 선택하면 분기·반기·매월 지급 시점의 세후 금액도 함께 보여줍니다.</p>
+      <pre class="formula">연 세전 배당금 = 투자금 × 배당률   (또는 연간 주당 배당금 × 보유 주식 수)
+세금(연)       = 연 세전 배당금 × 세율   (국내 15.4% · 미국 15% · 직접 입력 가능)
+연 세후 배당금 = 연 세전 배당금 × (1 − 세율)
+월 세후 배당금 = 연 세후 배당금 ÷ 12
+목표 월배당 필요 투자금 = (목표 월배당 × 12) ÷ (배당률 × (1 − 세율))</pre>
+      <p>미국 배당은 미국에서 15%를 먼저 원천징수한 뒤 입금됩니다. 미국 세율(15%)이 국내 원천징수 소득세율(14%)보다 높아 국내에서 추가로 원천징수하지 않습니다(소득세법 §129④). 따라서 1억 원·배당률 3.5% 기준으로 국내 배당은 세금 539,000원·세후 월 246,750원, 미국 배당은 세금 525,000원·세후 월 247,917원으로 계산됩니다.</p>
+      <p>고배당주 프리셋은 한국·미국 인기 배당주 14종의 최신 종가와 최근 12개월 배당 지급 이력으로 매일 자동 갱신됩니다. 프리셋을 누르면 시장·배당률·주당 배당금·주가·지급 주기가 자동으로 입력되며, 언제든 값을 직접 고쳐 계산할 수 있습니다. 프리셋의 배당수익률은 최근 12개월 실지급 배당 기준이므로 운용사가 공시한 미래 배당을 보장하지 않습니다.</p>
+    </section>
+
+    <div class="ad-slot ad-exclude" data-ad="in-article">
+      <span class="ad-label">광고</span>
+      <ins class="adsbygoogle" style="display:block; text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-8675368228460145" data-ad-slot="3333333333"></ins>
+    </div>
+
+    <section>
+      <h2>예시로 이해하기</h2>
+      <p>1억 원을 투자했을 때 배당률별 세후 월배당금은 다음과 같습니다. 국내 배당은 15.4%, 미국 배당은 15%를 각각 적용했습니다.</p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>배당률(연)</th><th class="num">세전 연 배당금</th><th class="num">국내 세후 월배당</th><th class="num">미국 세후 월배당</th></tr></thead>
+          <tbody>
+            <tr><td>3.0%</td><td class="num">3,000,000원</td><td class="num strong">211,500원</td><td class="num strong">212,500원</td></tr>
+            <tr><td>4.0%</td><td class="num">4,000,000원</td><td class="num strong">282,000원</td><td class="num strong">283,333원</td></tr>
+            <tr><td>5.0%</td><td class="num">5,000,000원</td><td class="num strong">352,500원</td><td class="num strong">354,167원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>목표 월배당별로 필요한 투자금은 배당률 3.5% 기준 다음과 같습니다. 목표가 2배가 되면 필요한 투자금도 2배가 됩니다.</p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>목표 월배당(세후)</th><th class="num">국내 (세율 15.4%)</th><th class="num">미국 (세율 15%)</th></tr></thead>
+          <tbody>
+            <tr><td>월 50만 원</td><td class="num">202,634,245원</td><td class="num">201,680,672원</td></tr>
+            <tr><td>월 100만 원</td><td class="num strong">405,268,490원</td><td class="num strong">403,361,345원</td></tr>
+            <tr><td>월 200만 원</td><td class="num">810,536,981원</td><td class="num">806,722,689원</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>배당 투자 전 확인할 점</h2>
+      <ul class="bullets">
+        <li><strong>배당률은 과거 12개월 기준입니다.</strong> 배당은 기업·운용사가 줄이거나 중단할 수 있고, 커버드콜 ETF(JEPI·JEPQ 등)는 옵션 프리미엄 수입에 따라 매달 배당금이 달라집니다.</li>
+        <li><strong>배당락에는 주가가 조정됩니다.</strong> 배당을 받으면 그만큼 주가가 내려가므로, 배당 직전 매수만으로 수익이 생기는 것은 아닙니다.</li>
+        <li><strong>금융소득 2,000만 원 초과 시 종합과세.</strong> 이자와 배당을 합쳐 연 2,000만 원을 넘으면 다른 소득과 합산해 6~45%(+지방세)로 과세됩니다. 해외 배당은 외국납부세액공제를 적용합니다.</li>
+        <li><strong>2026년 신설 — 고배당기업 배당소득 분리과세.</strong> 요건을 갖춘 고배당기업(전년 대비 배당 감소 없음 + 배당성향 40% 이상 등)의 배당은 2,000만 원을 넘어도 14%·20%·25%·30%(지방세 포함 15.4%·22%·27.5%·33%)로 분리과세를 선택할 수 있습니다. 신청서 제출이 필요하며 대상 기업은 KRX KIND '고배당기업 공시'에서 확인합니다.</li>
+        <li><strong>ISA·연금저축은 과세가 다릅니다.</strong> ISA는 국내 상장 상품 대상의 과세이연 계좌이고, 연금저축은 수령 시 연금소득세가 부과됩니다. '세율 직접 입력'으로 원하는 세율을 넣어 비교하세요.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>자주 묻는 질문</h2>
+      <div class="faq">
+        <details class="faq-item">
+          <summary>배당소득세 15.4%는 어떻게 구성되나요?</summary>
+          <p>국내 주식·ETF 배당금에는 소득세 14%와 지방소득세 1.4%를 합친 15.4%가 지급 시점에 원천징수됩니다. 이자·배당을 합한 금융소득이 연 2,000만 원을 넘으면 금융소득 종합과세 대상이 되어 다른 소득과 합산해 6~45%의 세율로 다시 정산합니다.</p>
+        </details>
+        <details class="faq-item">
+          <summary>미국주식 배당금은 세금을 두 번 내나요?</summary>
+          <p>한미 조세조약에 따라 미국에서 15%를 원천징수한 뒤 입금됩니다. 미국 세율 15%가 국내 원천징수 소득세율 14%보다 높아 국내 추가 원천징수는 없습니다(소득세법 §129④). 다만 금융소득이 연 2,000만 원을 넘으면 종합소득세 신고에서 외국납부세액공제를 적용합니다.</p>
+        </details>
+        <details class="faq-item">
+          <summary>월 100만 원 배당을 받으려면 얼마가 필요한가요?</summary>
+          <p>배당률 3.5% 기준으로 국내 배당(세율 15.4%)은 약 4억 527만 원, 미국 배당(세율 15%)은 약 4억 337만 원이 필요합니다. 필요 투자금 = (목표 월배당 × 12) ÷ (배당률 × (1 − 세율))로 계산하며, 배당률이 높을수록 필요한 투자금은 줄어듭니다.</p>
+        </details>
+        <details class="faq-item">
+          <summary>금융소득 2,000만 원을 넘으면 어떻게 되나요?</summary>
+          <p>이자와 배당을 합친 금융소득이 연 2,000만 원을 초과하면 금융소득 종합과세 대상이 됩니다. 다른 종합소득과 합산해 6~45% 세율(+지방소득세)로 과세되고, 이미 원천징수한 세액은 기납부세액으로 차감합니다. 2026년부터는 요건을 갖춘 고배당기업 배당금에 대해 14~30%의 분리과세를 신청서 제출로 선택할 수 있습니다.</p>
+        </details>
+        <details class="faq-item">
+          <summary>ISA·연금저축에서는 세금이 다른가요?</summary>
+          <p>ISA는 계좌 내 운용 소득을 과세이연하고 인출 시 저율로 과세하며, 국내 상장 상품이 대상입니다. 연금저축·IRP는 적립 시 세액공제를 받고 연금 수령 시 연금소득세(3.3~5.5%)로 과세됩니다. 계산기의 '세율 직접 입력'에 0% 등 원하는 세율을 넣어 비교해 볼 수 있으며, 과세이연일 뿐 인출 시 과세가 있다는 점을 기억하세요.</p>
+        </details>
+      </div>
+    </section>
+
+    <section>
+      <h2>함께 보면 좋은 계산기</h2>
+      <div class="related-grid" style="margin-top:12px">
+        <a class="related-card" href="/compound/"><strong>적립식 복리 계산기</strong><span>배당 재투자(DRIP)를 가정한 장기 성장을 계산합니다.</span><span class="rc-go">계산하기 →</span></a>
+        <a class="related-card" href="/average-down/"><strong>물타기·목표 평단가 계산기</strong><span>하락 시 평단가와 본전 회복률을 계산합니다.</span><span class="rc-go">계산하기 →</span></a>
+        <a class="related-card" href="/capital-gains-tax/"><strong>해외주식 양도소득세 계산기</strong><span>배당이 아닌 매매차익에 대한 양도세를 계산합니다.</span><span class="rc-go">계산하기 →</span></a>
+      </div>
+    </section>
+
+    <section>
+      <h2>출처 · 기준일</h2>
+      <ul class="sources">
+        <li>국세청 — 고배당기업 배당소득 분리과세 도입 보도참고자료(2026-03-09): <a href="https://nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=&amp;nttSn=1349597" rel="nofollow noopener" target="_blank">nts.go.kr</a></li>
+        <li>정책브리핑 — 고배당기업 배당소득 분리과세(2026-03-09): <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148960552" rel="nofollow noopener" target="_blank">korea.kr</a></li>
+        <li>삼일PwC — 금융소득종합과세 2,000만 원·배당 원천징수 15.4% 해설: <a href="https://www.pwc.com/kr/ko/insights/issue-brief/one-point-tax-11.html" rel="nofollow noopener" target="_blank">pwc.com</a></li>
+        <li>배당 데이터: Yahoo Finance Chart API(v8) 최신 종가·최근 12개월 배당 지급 이력. 각 페이지의 '기준일'은 프리셋 목록 상단에 표시되며 매일 자동 갱신됩니다.</li>
+      </ul>
+      <p class="article-meta-line">최초 작성 2026-12-28 · 최종 수정 2026-12-28 · 세법 기준 2026-12-28</p>
+      <div class="disclaimer-box">본 계산기는 2026년 12월 기준 세법(소득세법·지방세법·조세특례제한법·한미 조세조약)을 단순화한 것입니다. 실제 세액은 결제일 환율, 증권사 수수료, 금융소득 종합과세, 고배당기업 분리과세 선택, 외국납부세액공제, 감면·특례 적용 여부에 따라 달라질 수 있습니다. 신고 의무와 세액은 홈택스 또는 세무 전문가로 최종 확인하세요.</div>
+    </section>
+  </article>
+
+  <div class="ad-slot ad-exclude" data-ad="bottom-multiplex">
+    <span class="ad-label">광고</span>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8675368228460145" data-ad-slot="4444444444" data-ad-format="autorelaxed"></ins>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">주식계산랩 <span>주식 투자 계산기 허브</span></div>
+      <nav class="footer-links" aria-label="사이트 안내">
+        <a href="/about/">소개</a>
+        <a href="/privacy/">개인정보처리방침</a>
+        <a href="/disclaimer/">면책조항</a>
+        <a href="/contact/">문의</a>
+      </nav>
+    </div>
+    <p class="footer-disclaimer">이 사이트의 계산기와 콘텐츠는 입력한 수치로 산출한 참고용 정보이며, 투자 권유·자문 또는 세무·법률 자문이 아닙니다. 세율·수수료·환율·제도는 시점과 계좌·증권사에 따라 달라질 수 있으므로 실제 거래·신고 전에 국세청, 금융감독원, 한국거래소, 증권사 및 세무 전문가의 안내를 확인하시기 바랍니다. 투자에는 원금 손실 위험이 있으며, 과거의 수익률이 미래의 수익을 보장하지 않습니다.</p>
+    <p class="footer-copy">© 2026 주식계산랩 · 세법 기준 2026-12-28 · fin.kingdom2025.com</p>
+  </div>
+</footer>
+<script src="/assets/js/rates.js"></script>
+<script src="/assets/js/common.js"></script>
+<script src="/assets/js/calculators.js"></script>
+</body>
+</html>

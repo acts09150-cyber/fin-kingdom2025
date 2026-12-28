@@ -1,0 +1,10 @@
+# Cloudflare Pages 리다이렉트 — 끝에 / 를 붙인 URL 로 통일 (canonical 과 일치)
+/index.html            /                301
+/average-down/index.html       /average-down/       301
+/dividend/index.html           /dividend/           301
+/capital-gains-tax/index.html  /capital-gains-tax/  301
+/compound/index.html           /compound/           301
+/about/index.html              /about/              301
+/privacy/index.html            /privacy/            301
+/disclaimer/index.html         /disclaimer/         301
+/contact/index.html            /contact/            301
