@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T07:35:37+09:00",
+  "updated_at": "2026-12-29T07:48:33+09:00",
   "updated_date": "2026-12-29",
   "source": "Yahoo Finance Chart API (v8) — 최신 종가 · 최근 12개월 배당 지급 이력",
   "yield_basis": "최근 12개월 주당 배당금 합계 ÷ 최신 종가 × 100 (세전, 기준일 현재)",
@@ -35,7 +35,7 @@
       "exchange": "NYSEArca",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T07:35:37+09:00"
+      "fetched_at": "2026-12-29T07:48:33+09:00"
     },
     {
       "symbol": "O",
@@ -59,7 +59,7 @@
       "exchange": "NYSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T07:35:37+09:00"
+      "fetched_at": "2026-12-29T07:48:33+09:00"
     },
     {
       "symbol": "JEPI",
@@ -83,7 +83,7 @@
       "exchange": "NYSEArca",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T07:35:37+09:00"
+      "fetched_at": "2026-12-29T07:48:33+09:00"
     },
     {
       "symbol": "JEPQ",
@@ -107,7 +107,7 @@
       "exchange": "NasdaqGM",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T07:35:37+09:00"
+      "fetched_at": "2026-12-29T07:48:33+09:00"
     },
     {
       "symbol": "TLT",
@@ -131,7 +131,7 @@
       "exchange": "NasdaqGM",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T07:35:37+09:00"
+      "fetched_at": "2026-12-29T07:48:33+09:00"
     },
     {
       "symbol": "KO",
@@ -155,7 +155,7 @@
       "exchange": "NYSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T07:35:37+09:00"
+      "fetched_at": "2026-12-29T07:48:33+09:00"
     },
     {
       "symbol": "005930.KS",
@@ -168,9 +168,9 @@
       "price": 178700.0,
       "price_date": "2026-12-28",
       "currency": "KRW",
-      "dividend_yield": 2.99,
-      "annual_dividend": 5347.0,
-      "payouts_ttm": 3,
+      "dividend_yield": 3.31,
+      "annual_dividend": 5913.0,
+      "payouts_ttm": 4,
       "frequency": 4,
       "frequency_label": "분기배당",
       "last_ex_date": "2026-09-29",
@@ -179,7 +179,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T07:35:37+09:00"
+      "fetched_at": "2026-12-29T07:48:33+09:00"
     },
     {
       "symbol": "105560.KS",
@@ -203,7 +203,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T07:35:37+09:00"
+      "fetched_at": "2026-12-29T07:48:33+09:00"
     },
     {
       "symbol": "086790.KS",
@@ -227,7 +227,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T07:35:37+09:00"
+      "fetched_at": "2026-12-29T07:48:33+09:00"
     },
     {
       "symbol": "055550.KS",
@@ -251,7 +251,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T07:35:37+09:00"
+      "fetched_at": "2026-12-29T07:48:33+09:00"
     },
     {
       "symbol": "316140.KS",
@@ -275,7 +275,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T07:35:37+09:00"
+      "fetched_at": "2026-12-29T07:48:33+09:00"
     },
     {
       "symbol": "017670.KS",
@@ -299,7 +299,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T07:35:37+09:00"
+      "fetched_at": "2026-12-29T07:48:33+09:00"
     },
     {
       "symbol": "032640.KS",
@@ -323,7 +323,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T07:35:37+09:00"
+      "fetched_at": "2026-12-29T07:48:33+09:00"
     },
     {
       "symbol": "088980.KS",
@@ -336,9 +336,9 @@
       "price": 9570.0,
       "price_date": "2026-12-28",
       "currency": "KRW",
-      "dividend_yield": 3.66,
-      "annual_dividend": 350.0,
-      "payouts_ttm": 1,
+      "dividend_yield": 7.63,
+      "annual_dividend": 730.0,
+      "payouts_ttm": 2,
       "frequency": 2,
       "frequency_label": "반기배당",
       "last_ex_date": "2026-06-29",
@@ -347,7 +347,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T07:35:37+09:00"
+      "fetched_at": "2026-12-29T07:48:33+09:00"
     }
   ]
 }
