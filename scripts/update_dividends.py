@@ -6,6 +6,10 @@ Yahoo Finance 공개 Chart API(v8)에서 최신 종가와 최근 2년 배당 지
 `data/dividends.json`을 원자적(atomic)으로 갱신합니다.
 
 특징
+- TTM(최근 12개월) 합산은 365일 창에 15일 유예를 둔 380일 범위에서 회차를 모으되,
+  연간 예상 지급 횟수(분기 4회·반기 2회 등)를 넘으면 오래된 회차부터 제외한다.
+  → 연말·연초에 1~15일 차이로 직전 연도 회차가 빠지는 누락과, 같은 회차가 이미
+    올해 들어온 상태에서 과거 회차까지 더해지는 중복 합산을 함께 막는다.
 - 표준 라이브러리만 사용 (urllib) → GitHub Actions에서 별도 설치 불필요.
 - 종목 하나가 실패해도 전체를 망가뜨리지 않음: 실패한 종목은 기존 JSON의 유효값을 그대로 유지.
 - 모든 종목이 실패하면(네트워크 장애 등) 기존 파일을 덮어쓰지 않고 종료 코드 1로 종료.
@@ -62,6 +66,9 @@ TICKERS = [
     {"symbol": "032640.KS", "name": "LG Uplus Corp.", "name_ko": "LG유플러스", "market": "KR", "category": "통신"},
     {"symbol": "088980.KS", "name": "Macquarie Korea Infrastructure Fund", "name_ko": "맥쿼리인프라", "market": "KR", "category": "인프라 펀드"},
 ]
+
+# TTM 창(365일) 경계 보정용 유예 일수 — 연말·연초 휴장·주말·윤년으로 지급일이 1~15일 밀린 경우를 포함
+TTM_GRACE_DAYS = 15
 
 FREQ_LABEL = {
     12: "월배당",
@@ -150,7 +157,20 @@ def parse_symbol(symbol: str, payload: dict, now_kst: dt.datetime) -> dict:
 
     today = now_kst.astimezone(tz).date()
     window_start = today - dt.timedelta(days=365)
-    ttm = [e for e in events if window_start < e[0] <= today]
+    # 365일 창만 쓰면 "작년 같은 날" 지급분이 경계에서 잘린다.
+    # 예: 2026-12-29 기준(창 시작 2025-12-29)에서 2025-12-29 배당이 제외되어 연말·연초에
+    # 배당률이 반토막 난다(삼성전자 566원·맥쿼리인프라 380원 누락).
+    # → 창을 15일 넓힌 380일 범위에서 회차를 모으고, 연간 예상 지급 횟수(freq_est)를
+    #   넘으면 가장 오래된 회차부터 버린다. 같은 회차가 이미 올해 들어온 경우(예: 작년 12/29와
+    #   올해 12/28이 둘 다 380일 안에 있는 경우)에는 오래된 쪽이 빠져 중복 합산되지 않는다.
+    horizon = window_start - dt.timedelta(days=TTM_GRACE_DAYS)
+    eligible = [e for e in events if horizon <= e[0] <= today]
+    freq_est = frequency_from_dates(
+        [d for d, _ in eligible]
+        if len(eligible) >= 2
+        else [d for d, _ in events if d <= today][-6:]
+    )
+    ttm = eligible[-freq_est:] if len(eligible) > freq_est else eligible
     if not ttm and events:
         # 배당 지급 간격이 길어 최근 1년 내 지급이 없는 경우: 최근 2회 이벤트로 연환산
         # (예: 연 1회 배당인데 아직 이번 회차 배당락 전인 경우)
@@ -174,7 +194,9 @@ def parse_symbol(symbol: str, payload: dict, now_kst: dt.datetime) -> dict:
 
     annual = float(annual)
     dividend_yield = round(annual / price * 100.0, 2)
-    freq = frequency_from_dates(ttm_dates if len(ttm_dates) >= 2 else [d for d, _ in events[-6:]])
+    freq = frequency_from_dates(
+        ttm_dates if len(ttm_dates) >= 2 else [d for d, _ in events if d <= today][-6:]
+    )
     last_ex = events[-1][0].isoformat() if events else None
     last_amount = round(events[-1][1], 4) if events else None
     price_ts = meta.get("regularMarketTime")
