@@ -1,0 +1,45 @@
+name: Update dividend data (daily)
+
+# 매일 07:00 KST (UTC 22:00)에 실행되어 data/dividends.json 을 갱신하고 커밋·푸시합니다.
+# 푸시가 발생하면 Cloudflare Pages(Git 연동)가 자동으로 재배포합니다.
+on:
+  schedule:
+    - cron: "0 22 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-dividends
+  cancel-in-progress: false
+
+jobs:
+  update-dividends:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Update data/dividends.json (실패한 종목은 기존 값 유지)
+        run: python3 scripts/update_dividends.py
+
+      - name: Verify calculator test vectors (빌드 가드)
+        run: node tests/verify_vectors.mjs
+
+      - name: Commit and push if changed
+        run: |
+          if [ -z "$(git status --porcelain -- data/dividends.json)" ]; then
+            echo "변경 없음 — 커밋을 생략합니다."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/dividends.json
+          git commit -m "chore(data): 배당 데이터 자동 갱신 ($(TZ=Asia/Seoul date +%Y-%m-%d))"
+          git push
