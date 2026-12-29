@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T09:45:20+09:00",
+  "updated_at": "2026-12-29T13:03:30+09:00",
   "updated_date": "2026-12-29",
   "source": "Yahoo Finance Chart API (v8) — 최신 종가 · 최근 12개월 배당 지급 이력",
   "yield_basis": "최근 12개월 주당 배당금 합계 ÷ 최신 종가 × 100 (세전, 기준일 현재)",
@@ -35,7 +35,7 @@
       "exchange": "NYSEArca",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T09:45:20+09:00"
+      "fetched_at": "2026-12-29T13:03:30+09:00"
     },
     {
       "symbol": "O",
@@ -59,7 +59,7 @@
       "exchange": "NYSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T09:45:20+09:00"
+      "fetched_at": "2026-12-29T13:03:30+09:00"
     },
     {
       "symbol": "JEPI",
@@ -83,7 +83,7 @@
       "exchange": "NYSEArca",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T09:45:20+09:00"
+      "fetched_at": "2026-12-29T13:03:30+09:00"
     },
     {
       "symbol": "JEPQ",
@@ -107,7 +107,7 @@
       "exchange": "NasdaqGM",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T09:45:20+09:00"
+      "fetched_at": "2026-12-29T13:03:30+09:00"
     },
     {
       "symbol": "TLT",
@@ -131,7 +131,7 @@
       "exchange": "NasdaqGM",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T09:45:20+09:00"
+      "fetched_at": "2026-12-29T13:03:30+09:00"
     },
     {
       "symbol": "KO",
@@ -155,7 +155,7 @@
       "exchange": "NYSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T09:45:20+09:00"
+      "fetched_at": "2026-12-29T13:03:30+09:00"
     },
     {
       "symbol": "005930.KS",
@@ -165,10 +165,10 @@
       "market_label": "국내",
       "category": "국내 대형주",
       "popularity_rank": 7,
-      "price": 179900.0,
+      "price": 180900.0,
       "price_date": "2026-12-29",
       "currency": "KRW",
-      "dividend_yield": 3.29,
+      "dividend_yield": 3.27,
       "annual_dividend": 5913.0,
       "payouts_ttm": 4,
       "frequency": 4,
@@ -179,7 +179,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T09:45:20+09:00"
+      "fetched_at": "2026-12-29T13:03:30+09:00"
     },
     {
       "symbol": "105560.KS",
@@ -189,10 +189,10 @@
       "market_label": "국내",
       "category": "금융지주",
       "popularity_rank": 8,
-      "price": 142800.0,
+      "price": 143900.0,
       "price_date": "2026-12-29",
       "currency": "KRW",
-      "dividend_yield": 3.55,
+      "dividend_yield": 3.52,
       "annual_dividend": 5070.0,
       "payouts_ttm": 4,
       "frequency": 4,
@@ -203,7 +203,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T09:45:20+09:00"
+      "fetched_at": "2026-12-29T13:03:30+09:00"
     },
     {
       "symbol": "086790.KS",
@@ -213,10 +213,10 @@
       "market_label": "국내",
       "category": "금융지주",
       "popularity_rank": 9,
-      "price": 113100.0,
+      "price": 114100.0,
       "price_date": "2026-12-29",
       "currency": "KRW",
-      "dividend_yield": 4.27,
+      "dividend_yield": 4.23,
       "annual_dividend": 4831.0,
       "payouts_ttm": 4,
       "frequency": 4,
@@ -227,7 +227,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T09:45:20+09:00"
+      "fetched_at": "2026-12-29T13:03:30+09:00"
     },
     {
       "symbol": "055550.KS",
@@ -237,10 +237,10 @@
       "market_label": "국내",
       "category": "금융지주",
       "popularity_rank": 10,
-      "price": 85900.0,
+      "price": 86700.0,
       "price_date": "2026-12-29",
       "currency": "KRW",
-      "dividend_yield": 3.61,
+      "dividend_yield": 3.58,
       "annual_dividend": 3100.0,
       "payouts_ttm": 4,
       "frequency": 4,
@@ -251,7 +251,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T09:45:20+09:00"
+      "fetched_at": "2026-12-29T13:03:30+09:00"
     },
     {
       "symbol": "316140.KS",
@@ -261,10 +261,10 @@
       "market_label": "국내",
       "category": "금융지주",
       "popularity_rank": 11,
-      "price": 29950.0,
+      "price": 30200.0,
       "price_date": "2026-12-29",
       "currency": "KRW",
-      "dividend_yield": 4.74,
+      "dividend_yield": 4.7,
       "annual_dividend": 1420.0,
       "payouts_ttm": 4,
       "frequency": 4,
@@ -275,7 +275,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T09:45:20+09:00"
+      "fetched_at": "2026-12-29T13:03:30+09:00"
     },
     {
       "symbol": "017670.KS",
@@ -285,10 +285,10 @@
       "market_label": "국내",
       "category": "통신",
       "popularity_rank": 12,
-      "price": 73300.0,
+      "price": 74200.0,
       "price_date": "2026-12-29",
       "currency": "KRW",
-      "dividend_yield": 3.4,
+      "dividend_yield": 3.36,
       "annual_dividend": 2490.0,
       "payouts_ttm": 3,
       "frequency": 4,
@@ -299,7 +299,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T09:45:20+09:00"
+      "fetched_at": "2026-12-29T13:03:30+09:00"
     },
     {
       "symbol": "032640.KS",
@@ -309,10 +309,10 @@
       "market_label": "국내",
       "category": "통신",
       "popularity_rank": 13,
-      "price": 14890.0,
+      "price": 15000.0,
       "price_date": "2026-12-29",
       "currency": "KRW",
-      "dividend_yield": 4.57,
+      "dividend_yield": 4.53,
       "annual_dividend": 680.0,
       "payouts_ttm": 2,
       "frequency": 3,
@@ -323,7 +323,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T09:45:20+09:00"
+      "fetched_at": "2026-12-29T13:03:30+09:00"
     },
     {
       "symbol": "088980.KS",
@@ -333,10 +333,10 @@
       "market_label": "국내",
       "category": "인프라 펀드",
       "popularity_rank": 14,
-      "price": 9300.0,
+      "price": 9270.0,
       "price_date": "2026-12-29",
       "currency": "KRW",
-      "dividend_yield": 7.85,
+      "dividend_yield": 7.87,
       "annual_dividend": 730.0,
       "payouts_ttm": 2,
       "frequency": 2,
@@ -347,7 +347,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-29T09:45:20+09:00"
+      "fetched_at": "2026-12-29T13:03:30+09:00"
     }
   ]
 }
