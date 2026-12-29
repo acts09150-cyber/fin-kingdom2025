@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>공모주 청약 일정 | 공모주 증거금·상장일 수익 계산기 – 주식계산랩</title>
+  <meta name="description" content="공모주 청약·상장 일정을 매일 아침 자동 갱신으로 확인하고, 공모가와 청약 주수로 필요 청약 증거금(50% 기준)과 상장일 수익률별 예상 매도금액·순수익을 계산합니다.">
+  <link rel="canonical" href="https://fin.kingdom2025.com/ipo/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="주식계산랩">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="공모주 청약 일정 | 공모주 증거금·상장일 수익 계산기">
+  <meta property="og:description" content="공모주 청약·상장 일정 매일 자동 갱신 · 공모가와 청약 주수로 필요 증거금과 상장일 수익률별 순수익을 계산합니다.">
+  <meta property="og:url" content="https://fin.kingdom2025.com/ipo/">
+  <meta property="og:image" content="https://fin.kingdom2025.com/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="google-adsense-account" content="ca-pub-8675368228460145">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8675368228460145" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"공모주 청약 일정·증거금 계산기","url":"https://fin.kingdom2025.com/ipo/","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"description":"공모주 청약·상장 일정을 매일 자동 갱신으로 확인하고, 공모가와 청약 주수로 필요 청약 증거금(50% 기준)과 상장일 수익률별 예상 매도금액·순수익을 계산합니다."}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"주식계산랩","item":"https://fin.kingdom2025.com/"},
+    {"@type":"ListItem","position":2,"name":"공모주 청약 일정·계산기","item":"https://fin.kingdom2025.com/ipo/"}
+  ]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"공모주 청약 증거금은 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"일반청약자 청약 증거금은 보통 청약금액(공모가 × 청약 주수)의 50%입니다. 예를 들어 공모가 10,000원에 10주를 청약하면 청약금액 100,000원의 50%인 50,000원이 필요합니다. 스팩(SPAC) 등 일부 종목은 증거금률이 100%이므로 계산기의 증거금률을 100%로 바꿔 확인하세요."}},
+    {"@type":"Question","name":"공모주 상장일 수익률은 어디까지 가능한가요?","acceptedAnswer":{"@type":"Answer","text":"2023년 6월 26일부터 신규상장 종목의 상장 당일 기준가격은 공모가격으로 정해지고, 가격제한폭은 공모가의 60%~400%입니다. 즉 공모가 대비 -40%에서 +400%까지 움직일 수 있습니다. 계산기는 -40% ~ +400% 범위에서 예상 매도금액과 순수익을 계산합니다."}},
+    {"@type":"Question","name":"공모주 수익은 세금과 수수료를 떼나요?","acceptedAnswer":{"@type":"Answer","text":"매도 시 증권거래세 0.20%(2026년 코스피·코스닥 공통)와 증권사 매매수수료(온라인 약 0.015% 수준)가 부과됩니다. 청약 시에는 거래세가 없고, 배정 후 상장 당일 매도할 때 거래세와 수수료가 차감됩니다. 계산기의 예상 매도비용은 거래세 0.20%와 수수료 0.015%를 가정한 참고값입니다."}},
+    {"@type":"Question","name":"공모주 청약 일정은 언제 갱신되나요?","acceptedAnswer":{"@type":"Answer","text":"매일 아침 7시(KST)에 38커뮤니케이션 공개 자료에서 공모주 청약일정·신규상장·종목 상세를 수집해 자동으로 갱신합니다. 화면 상단의 '일정 기준' 날짜가 마지막 갱신 시각입니다."}},
+    {"@type":"Question","name":"공모주 청약은 몇 주부터 할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"균등배정은 대부분의 종목에서 최소 청약 주수(일반적으로 10주 또는 20주, 주관사·종목마다 다름) 이상 청약하면 균등배정 물량을 추첨으로 나눠 줍니다. 비례배정은 청약 증거금에 비례해 배정됩니다. 정확한 최소 주수는 각 종목 증권신고서와 주관사 공시를 확인하세요."}}
+  ]}
+  </script>
+</head>
+<body data-page="ipo">
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/" aria-label="주식계산랩 홈">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 19v-7"/><path d="M10 19V5"/><path d="M15 19v-5"/><path d="M20 19V9"/></svg></span>
+      <span class="brand-text"><strong>주식계산랩</strong><span>fin.kingdom2025.com</span></span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="/dividend/">배당금·월배당</a>
+      <a href="/average-down/">물타기</a>
+      <a href="/capital-gains-tax/">양도세</a>
+      <a href="/compound/">적립식 복리</a>
+      <a href="/ipo/" aria-current="page">공모주</a>
+      <a href="/about/">소개</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabs" aria-label="계산기 모음">
+  <div class="tabs-inner">
+    <a href="/dividend/">배당금·월배당</a>
+    <a href="/average-down/">물타기</a>
+    <a href="/capital-gains-tax/">양도세</a>
+    <a href="/compound/">적립식 복리</a>
+    <a href="/ipo/" aria-current="page">공모주</a>
+  </div>
+</nav>
+<main id="main" class="page ipo-page">
+  <div class="page-head">
+    <p class="kicker">IPO Calendar · 공모주 청약·상장</p>
+    <h1>공모주 청약 일정 &amp; 상장 수익 계산기</h1>
+    <p class="lede">청약 예정 공모주 일정과 최근 상장 성적을 매일 아침 자동으로 갱신해 보여 주고, 공모가와 청약 주수만 넣으면 필요 청약 증거금(50% 기준)과 상장일 수익률별 예상 매도금액·순수익을 계산합니다.</p>
+    <ul class="meta-badges">
+      <li class="is-strong" id="ipo-updated">일정 기준 불러오는 중…</li>
+      <li>매일 07:00 자동 갱신</li>
+      <li>출처 38커뮤니케이션</li>
+      <li>입력값 서버 전송 없음</li>
+    </ul>
+  </div>
+
+  <div class="ad-slot ad-exclude" data-ad="top">
+    <span class="ad-label">광고</span>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8675368228460145" data-ad-slot="4796893345" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  </div>
+
+  <section class="section ipo-board" id="board" aria-labelledby="ipo-board-title">
+    <div class="section-head">
+      <div>
+        <p class="section-kicker">IPO Calendar</p>
+        <h2 class="section-title" id="ipo-board-title">공모주 청약 · 상장 일정 보드</h2>
+        <p class="section-sub" id="ipo-board-sub">공모주 일정을 불러오는 중…</p>
+      </div>
+    </div>
+    <div class="ipo-board-bar">
+      <div class="seg ipo-filter" role="group" aria-label="공모주 상태 필터" id="ipo-filter">
+        <button type="button" class="seg-btn is-active" data-value="all" aria-pressed="true">전체 <span class="ipo-seg-n" id="ipo-n-all">–</span></button>
+        <button type="button" class="seg-btn" data-value="upcoming" aria-pressed="false">청약중·예정 <span class="ipo-seg-n" id="ipo-n-upcoming">–</span></button>
+        <button type="button" class="seg-btn" data-value="listed" aria-pressed="false">상장예정·최근 <span class="ipo-seg-n" id="ipo-n-listed">–</span></button>
+      </div>
+    </div>
+    <div class="ipo-grid" id="ipo-cards" aria-live="polite">
+      <p class="note note-info ipo-empty">공모주 청약·상장 일정을 불러오는 중…</p>
+    </div>
+    <p class="caption" id="ipo-board-note">일정 기준 불러오는 중… · 출처: 38커뮤니케이션(공모주 청약일정·신규상장·종목 상세). 청약 일정·공모가는 증권신고서 정정 등으로 변경될 수 있으므로 청약 전 주관사 공시를 확인하세요.</p>
+  </section>
+
+  <section class="section" id="calc" aria-labelledby="ipo-calc-title">
+    <div class="section-head">
+      <div>
+        <p class="section-kicker">Calculator 05 · IPO</p>
+        <h2 class="section-title" id="ipo-calc-title">공모주 증거금 &amp; 상장일 수익 계산기</h2>
+        <p class="section-sub">공모가와 청약 주수 → 필요 청약 증거금(50% 기준) · 수익률별 예상 매도금액·순수익.</p>
+      </div>
+    </div>
+    <div class="calc-grid">
+      <form class="panel calc-card ad-exclude" id="ipo-form" novalidate autocomplete="off">
+        <div class="panel-head">
+          <div>
+            <div class="panel-kicker">Input</div>
+            <h2 class="panel-title">공모가 · 청약 조건</h2>
+          </div>
+          <div class="seg" role="group" aria-label="청약 증거금률" id="ipo-margin">
+            <button type="button" class="seg-btn is-active" data-value="50" aria-pressed="true">50%</button>
+            <button type="button" class="seg-btn" data-value="100" aria-pressed="false">100%</button>
+          </div>
+        </div>
+        <p class="ipo-picked" id="ipo-picked" hidden></p>
+        <div class="field">
+          <label class="field-label" for="ipo-offer">공모가 <small>확정공모가 또는 희망공모가 하한</small></label>
+          <div class="input-wrap"><input id="ipo-offer" type="text" inputmode="decimal" data-decimals="0" data-num value="10000" autocomplete="off"><span class="unit">원</span></div>
+        </div>
+        <div class="field">
+          <label class="field-label" for="ipo-shares">청약 주수 <small>균등배정 최소 주수는 보통 10주 또는 20주</small></label>
+          <div class="input-wrap"><input id="ipo-shares" type="text" inputmode="decimal" data-decimals="0" data-num value="10" autocomplete="off"><span class="unit">주</span></div>
+        </div>
+        <div class="chips" style="margin:2px 0 8px">
+          <span class="chip-label">주수</span>
+          <button type="button" class="chip" data-ipo-shares="10">10주</button>
+          <button type="button" class="chip" data-ipo-shares="20">20주</button>
+          <button type="button" class="chip" data-ipo-shares="50">50주</button>
+          <button type="button" class="chip" data-ipo-shares="100">100주</button>
+          <button type="button" class="chip" data-ipo-shares="500">500주</button>
+        </div>
+        <div class="field">
+          <label class="field-label" for="ipo-ret">상장일 수익률 <small>공모가 대비, -40% ~ +400% (상장일 가격제한폭)</small></label>
+          <div class="input-wrap"><input id="ipo-ret" type="text" inputmode="decimal" value="60" autocomplete="off"><span class="unit">%</span></div>
+        </div>
+        <div class="chips" style="margin:2px 0 8px">
+          <span class="chip-label">수익률</span>
+          <button type="button" class="chip" data-ipo-ret="-40">-40%</button>
+          <button type="button" class="chip" data-ipo-ret="30">+30%</button>
+          <button type="button" class="chip" data-ipo-ret="60">+60%</button>
+          <button type="button" class="chip" data-ipo-ret="100">+100%</button>
+          <button type="button" class="chip" data-ipo-ret="200">+200%</button>
+          <button type="button" class="chip" data-ipo-ret="300">+300%</button>
+          <button type="button" class="chip" data-ipo-ret="400">+400%</button>
+        </div>
+        <p class="result-note">입력을 바꾸면 자동으로 다시 계산됩니다. 입력값은 이 브라우저 밖으로 나가지 않습니다. 증거금률은 일반청약자 기준 50%가 기본이며, 스팩(SPAC) 등 100% 종목은 100%를 선택하세요.</p>
+      </form>
+
+      <div class="calc-side">
+        <section class="panel result-card ad-exclude is-empty" id="ipo-result" aria-live="polite" aria-atomic="true">
+          <div class="result-head">
+            <span class="result-label" id="ipo-res-label">필요 청약 증거금</span>
+            <span class="pill" id="ipo-res-pill" hidden></span>
+          </div>
+          <div class="result-main" id="ipo-res-main">공모가와 청약 주수를 입력하면 자동으로 계산됩니다</div>
+          <p class="result-desc" id="ipo-res-desc"></p>
+          <dl class="summary-list" id="ipo-summary" hidden></dl>
+          <div class="result-extra ipo-scen-wrap">
+            <div class="extra-title">수익률별 예상 매도금액 · 순수익</div>
+            <div class="ipo-scen" id="ipo-scenarios"></div>
+          </div>
+          <div class="result-actions">
+            <button type="button" class="btn btn-sm" id="ipo-copy">결과 복사</button>
+            <button type="button" class="btn btn-sm" id="ipo-share">공유</button>
+            <button type="button" class="btn btn-sm" id="ipo-reset">초기화</button>
+          </div>
+          <p class="result-note">계산 결과는 참고용이며 투자 권유가 아닙니다. · 2026년 증권거래세·수수료 가정 · 입력값은 서버로 전송되지 않습니다.</p>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <div class="ad-slot ad-exclude" data-ad="result-bottom">
+    <span class="ad-label">광고</span>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8675368228460145" data-ad-slot="7075360299" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  </div>
+
+  <nav class="related" aria-label="다른 계산기">
+    <div class="section-head"><h2 class="section-title">다른 계산기</h2></div>
+    <div class="related-grid">
+      <a class="related-card" href="/dividend/"><span class="rc-kicker">01 · DIVIDEND</span><strong>배당금·월배당 계산기</strong><span>세후 월배당과 목표 월배당에 필요한 투자금을 계산합니다.</span><span class="rc-go">열기 →</span></a>
+      <a class="related-card" href="/average-down/"><span class="rc-kicker">02 · AVERAGE DOWN</span><strong>물타기·목표 평단가 계산기</strong><span>새 평단가와 목표 평단가까지 필요한 수량·금액을 계산합니다.</span><span class="rc-go">열기 →</span></a>
+      <a class="related-card" href="/compound/"><span class="rc-kicker">04 · COMPOUND</span><strong>적립식 복리 계산기</strong><span>배당 재투자를 가정한 장기 복리 성장을 시뮬레이션합니다.</span><span class="rc-go">열기 →</span></a>
+    </div>
+  </nav>
+
+  <article class="article">
+    <section>
+      <h2 id="guide">공모주 청약 일정과 증거금 계산 방법</h2>
+      <p>공모주(IPO)는 기업이 상장 전에 일반 투자자에게 새 주식을 공모하는 제도입니다. 이 페이지에서는 38커뮤니케이션 공개 자료에서 매일 아침 갱신한 공모주 청약 일정(수요예측일·청약일·환불일·상장일·공모가·주관사)과 최근 상장 종목의 공모가 대비 성적을 먼저 보여 줍니다. 일정 카드에서 '이 종목으로 계산'을 누르면 해당 종목의 공모가가 아래 계산기에 자동 입력됩니다.</p>
+      <pre class="formula">청약금액       = 공모가 × 청약 주수
+필요 증거금     = 청약금액 × 청약 증거금률   (일반 50% · 스팩 등 100%)
+예상 매도금액   = 청약금액 × (1 + 상장일 수익률)
+예상 차익       = 예상 매도금액 − 청약금액
+예상 매도비용   = 예상 매도금액 × (증권거래세 0.20% + 매도 수수료 약 0.015%)
+순수익          = 예상 매도금액 − 청약금액 − 예상 매도비용</pre>
+      <p>예를 들어 공모가 10,000원인 종목에 10주를 청약하면 청약금액은 100,000원이고, 증거금률 50% 기준 필요 청약 증거금은 50,000원입니다. 상장일 주가가 공모가보다 60% 오르면 예상 매도금액은 160,000원, 차익은 60,000원이며, 여기서 증권거래세와 매도 수수료(약 344원)를 빼면 순수익은 약 59,656원입니다.</p>
+    </section>
+
+    <div class="ad-slot ad-exclude" data-ad="in-article">
+      <span class="ad-label">광고</span>
+      <ins class="adsbygoogle" style="display:block; text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-8675368228460145" data-ad-slot="9087492149"></ins>
+    </div>
+
+    <section>
+      <h2>예시로 이해하기 — 공모가 10,000원 · 10주 · 증거금 50%</h2>
+      <p>청약금액 100,000원, 필요 증거금 50,000원을 넣은 예시입니다. 순수익은 매도금액에서 증권거래세 0.20%와 수수료 0.015%를 뺀 값입니다.</p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>상장일 수익률</th><th class="num">상장일 주가</th><th class="num">예상 매도금액</th><th class="num">순수익</th></tr></thead>
+          <tbody>
+            <tr><td>-40% (하한)</td><td class="num">6,000원</td><td class="num">60,000원</td><td class="num neg">-40,129원</td></tr>
+            <tr><td>+30%</td><td class="num">13,000원</td><td class="num">130,000원</td><td class="num strong">+29,720원</td></tr>
+            <tr><td>+60%</td><td class="num">16,000원</td><td class="num">160,000원</td><td class="num strong">+59,656원</td></tr>
+            <tr><td>+100%</td><td class="num">20,000원</td><td class="num">200,000원</td><td class="num strong">+99,570원</td></tr>
+            <tr><td>+200%</td><td class="num">30,000원</td><td class="num">300,000원</td><td class="num strong">+199,355원</td></tr>
+            <tr><td>+300%</td><td class="num">40,000원</td><td class="num">400,000원</td><td class="num strong">+299,140원</td></tr>
+            <tr><td>+400% (상한)</td><td class="num">50,000원</td><td class="num">500,000원</td><td class="num strong">+398,925원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="caption">증거금 50,000원 대비 수익률로 보면 +60% 구간에서 약 +119.3%, +400% 구간에서 약 +797.9%에 해당합니다. 반대로 하한(-40%)에서는 증거금 이상의 손실이 날 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2>공모주 상장일 가격제한폭 — -40% ~ +400%</h2>
+      <p>2023년 6월 26일부터 신규상장 종목의 상장 당일 기준가격은 공모가격으로 정해지고, 가격제한폭은 공모가격의 60%~400%로 넓어졌습니다. 다시 말해 상장일 주가는 공모가 대비 <strong>-40%에서 +400%</strong>까지 움직일 수 있습니다. 예전처럼 '따상'(시초가가 공모가의 2배로 결정된 뒤 상한가)이 고정된 구조가 아니므로, 수익률 시나리오를 폭넓게 두고 보는 것이 좋습니다. 계산기의 수익률 버튼(-40%·+30%·+60%·+100%·+200%·+300%·+400%)과 직접 입력으로 원하는 구간을 확인하세요.</p>
+    </section>
+
+    <section>
+      <h2>공모주 청약 전에 확인할 점</h2>
+      <ul class="bullets">
+        <li><strong>증거금률은 종목마다 다릅니다.</strong> 일반 공모주는 보통 청약금액의 50%를 증거금으로 받지만, 스팩(SPAC) 등 일부 종목은 100%를 요구합니다. 계산기 상단에서 50%·100%를 선택할 수 있고, 일정 카드의 '수요예측·청약·환불' 일정과 함께 확인하세요.</li>
+        <li><strong>균등배정과 비례배정.</strong> 균등배정은 최소 청약 주수(보통 10주 또는 20주, 주관사·종목에 따라 다름) 이상 청약하면 균등 물량을 추첨으로 배정하고, 비례배정은 청약 증거금에 비례해 배정합니다. 최소 주수와 배정 비율은 종목별 증권신고서를 확인하세요.</li>
+        <li><strong>환불일과 상장일.</strong> 청약 후 배정되지 않은 증거금은 환불일에 돌려받고, 상장일은 증권신고서 일정에 따라 변경될 수 있습니다. 일정 카드의 날짜는 38커뮤니케이션 공시 기준이며 매일 아침 갱신됩니다.</li>
+        <li><strong>매도 비용.</strong> 매도 시 증권거래세 0.20%(2026년 코스피·코스닥 공통)와 증권사 수수료(온라인 약 0.015% 수준)가 부과됩니다. 계산기는 이를 참고값으로 차감하며, 실제 수수료는 증권사·계좌에 따라 달라집니다.</li>
+        <li><strong>공모주 투자에도 원금 손실 위험이 있습니다.</strong> 상장 첫날 하한(-40%)까지 내려갈 수 있고, 상장 이후 주가는 공모가 아래로 내려갈 수 있습니다. 이 페이지의 일정과 계산 결과는 투자 권유가 아닌 참고 정보입니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>자주 묻는 질문</h2>
+      <div class="faq">
+        <details class="faq-item">
+          <summary>공모주 청약 증거금은 얼마인가요?</summary>
+          <p>일반청약자 청약 증거금은 보통 청약금액(공모가 × 청약 주수)의 50%입니다. 예를 들어 공모가 10,000원에 10주를 청약하면 청약금액 100,000원의 50%인 50,000원이 필요합니다. 스팩(SPAC) 등 일부 종목은 증거금률이 100%이므로 계산기의 증거금률을 100%로 바꿔 확인하세요.</p>
+        </details>
+        <details class="faq-item">
+          <summary>공모주 상장일 수익률은 어디까지 가능한가요?</summary>
+          <p>2023년 6월 26일부터 신규상장 종목의 상장 당일 기준가격은 공모가격으로 정해지고, 가격제한폭은 공모가의 60%~400%입니다. 즉 공모가 대비 -40%에서 +400%까지 움직일 수 있습니다. 계산기는 -40% ~ +400% 범위에서 예상 매도금액과 순수익을 계산합니다.</p>
+        </details>
+        <details class="faq-item">
+          <summary>공모주 수익은 세금과 수수료를 떼나요?</summary>
+          <p>매도 시 증권거래세 0.20%(2026년 코스피·코스닥 공통)와 증권사 매매수수료(온라인 약 0.015% 수준)가 부과됩니다. 청약 시에는 거래세가 없고, 배정 후 상장 당일 매도할 때 거래세와 수수료가 차감됩니다. 계산기의 예상 매도비용은 거래세 0.20%와 수수료 0.015%를 가정한 참고값입니다.</p>
+        </details>
+        <details class="faq-item">
+          <summary>공모주 청약 일정은 언제 갱신되나요?</summary>
+          <p>매일 아침 7시(KST)에 38커뮤니케이션 공개 자료에서 공모주 청약일정·신규상장·종목 상세를 수집해 자동으로 갱신합니다. 화면 상단의 '일정 기준' 날짜가 마지막 갱신 시각입니다.</p>
+        </details>
+        <details class="faq-item">
+          <summary>공모주 청약은 몇 주부터 할 수 있나요?</summary>
+          <p>균등배정은 대부분의 종목에서 최소 청약 주수(일반적으로 10주 또는 20주, 주관사·종목마다 다름) 이상 청약하면 균등배정 물량을 추첨으로 나눠 줍니다. 비례배정은 청약 증거금에 비례해 배정됩니다. 정확한 최소 주수는 각 종목 증권신고서와 주관사 공시를 확인하세요.</p>
+        </details>
+      </div>
+    </section>
+
+    <section>
+      <h2>출처 · 기준일</h2>
+      <ul class="sources">
+        <li>공모주 청약일정·신규상장·종목 상세: 38커뮤니케이션 — <a href="https://www.38.co.kr/html/fund/index.htm?o=k" rel="nofollow noopener" target="_blank">공모주 청약일정</a> · <a href="https://www.38.co.kr/html/fund/index.htm?o=nw" rel="nofollow noopener" target="_blank">신규상장</a> (매일 07:00 KST 자동 갱신, <code>data/ipo.json</code>)</li>
+        <li>한국거래소 — 신규상장종목 상장일 기준가격 및 가격제한폭(공모가의 60%~400%): <a href="https://regulation.krx.co.kr/contents/RGL/03/03020203/RGL03020203.jsp" rel="nofollow noopener" target="_blank">regulation.krx.co.kr</a></li>
+        <li>증권거래세율 0.20%(2026년 코스피·코스닥): 한국투자증권·토스증권 2026년 증권거래세 변경 안내</li>
+        <li>매도 수수료 0.015%는 온라인 증권사 평균 수준을 가정한 계산용 참고값입니다.</li>
+      </ul>
+      <p class="article-meta-line">최초 작성 2026-12-29 · 최종 수정 2026-12-29 · 기준 2026-12-29</p>
+      <div class="disclaimer-box">이 페이지의 공모주 일정·공모가·상장 성적은 38커뮤니케이션 공개 자료를 정리한 참고 정보이며, 증권신고서 정정·주관사 사정 등으로 변경될 수 있습니다. 계산 결과는 단순화한 산수 결과로 투자 권유·자문이 아닙니다. 청약 전 주관사 공시와 증권신고서를 확인하세요.</div>
+    </section>
+  </article>
+
+  <div class="ad-slot ad-exclude" data-ad="bottom-multiplex">
+    <span class="ad-label">광고</span>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8675368228460145" data-ad-slot="5514866617" data-ad-format="autorelaxed"></ins>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">주식계산랩 <span>주식 투자 계산기 허브</span></div>
+      <nav class="footer-links" aria-label="사이트 안내">
+        <a href="/about/">소개</a>
+        <a href="/privacy/">개인정보처리방침</a>
+        <a href="/disclaimer/">면책조항</a>
+        <a href="/contact/">문의</a>
+      </nav>
+    </div>
+    <p class="footer-disclaimer">이 사이트의 계산기와 콘텐츠는 입력한 수치로 산출한 참고용 정보이며, 투자 권유·자문 또는 세무·법률 자문이 아닙니다. 세율·수수료·환율·제도는 시점과 계좌·증권사에 따라 달라질 수 있으므로 실제 거래·신고 전에 국세청, 금융감독원, 한국거래소, 증권사 및 세무 전문가의 안내를 확인하시기 바랍니다. 투자에는 원금 손실 위험이 있으며, 과거의 수익률이 미래의 수익을 보장하지 않습니다.</p>
+    <p class="footer-copy">© 2026 주식계산랩 · 세법 기준 2026-12-28 · fin.kingdom2025.com</p>
+  </div>
+</footer>
+<script src="/assets/js/rates.js"></script>
+<script src="/assets/js/common.js"></script>
+<script src="/assets/js/ipo.js"></script>
+</body>
+</html>
