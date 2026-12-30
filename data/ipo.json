@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T13:03:32+09:00",
-  "updated_date": "2026-12-29",
+  "updated_at": "2026-12-30T11:18:51+09:00",
+  "updated_date": "2026-12-30",
   "source": "38커뮤니케이션 공개 페이지 — 공모주 청약일정(o=k) · 신규상장(o=nw) · 종목 상세",
   "source_url": "https://www.38.co.kr/html/fund/index.htm?o=k",
   "new_listing_url": "https://www.38.co.kr/html/fund/index.htm?o=nw",
@@ -53,7 +53,7 @@
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2365",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2366",
@@ -86,7 +86,7 @@
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2366",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2360",
@@ -119,7 +119,7 @@
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2360",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2361",
@@ -152,7 +152,7 @@
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2361",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2368",
@@ -185,7 +185,7 @@
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2368",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2348",
@@ -218,7 +218,7 @@
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2348",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2364",
@@ -251,7 +251,7 @@
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2364",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2363",
@@ -284,7 +284,7 @@
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2363",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2367",
@@ -317,7 +317,7 @@
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2367",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2341",
@@ -341,16 +341,16 @@
       "limit_min": 13000,
       "limit_max": 16000,
       "listed": true,
-      "current_price": 29700,
-      "prev_day_pct": 29.98,
+      "current_price": 38600,
+      "prev_day_pct": 29.97,
       "open_price": 25300,
       "open_vs_offer_pct": 216.25,
       "first_close": 22850,
-      "vs_offer_pct": 271.25,
+      "vs_offer_pct": 382.5,
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2341",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2362",
@@ -374,16 +374,16 @@
       "limit_min": 28000,
       "limit_max": 33000,
       "listed": true,
-      "current_price": 11310,
-      "prev_day_pct": -5.12,
+      "current_price": 11380,
+      "prev_day_pct": 0.62,
       "open_price": 23500,
       "open_vs_offer_pct": 104.35,
       "first_close": 14700,
-      "vs_offer_pct": -1.65,
+      "vs_offer_pct": -1.04,
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2362",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2356",
@@ -407,16 +407,16 @@
       "limit_min": 9000,
       "limit_max": 11000,
       "listed": true,
-      "current_price": 8790,
-      "prev_day_pct": 1.97,
+      "current_price": 10890,
+      "prev_day_pct": 23.89,
       "open_price": 17310,
       "open_vs_offer_pct": 188.5,
       "first_close": 8670,
-      "vs_offer_pct": 46.5,
+      "vs_offer_pct": 81.5,
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2356",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2353",
@@ -440,16 +440,16 @@
       "limit_min": null,
       "limit_max": null,
       "listed": true,
-      "current_price": 11790,
-      "prev_day_pct": 9.17,
+      "current_price": 14950,
+      "prev_day_pct": 26.8,
       "open_price": 17700,
       "open_vs_offer_pct": 121.25,
       "first_close": 12680,
-      "vs_offer_pct": 47.38,
+      "vs_offer_pct": 86.88,
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2353",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2358",
@@ -473,16 +473,16 @@
       "limit_min": 8000,
       "limit_max": 10000,
       "listed": true,
-      "current_price": 14750,
-      "prev_day_pct": 9.58,
+      "current_price": 16470,
+      "prev_day_pct": 11.66,
       "open_price": 15130,
       "open_vs_offer_pct": 51.3,
       "first_close": 28000,
-      "vs_offer_pct": 47.5,
+      "vs_offer_pct": 64.7,
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2358",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2354",
@@ -506,16 +506,16 @@
       "limit_min": 80000,
       "limit_max": 90000,
       "listed": true,
-      "current_price": 1862,
-      "prev_day_pct": -0.05,
+      "current_price": 1864,
+      "prev_day_pct": 0.11,
       "open_price": 2315,
       "open_vs_offer_pct": 15.75,
       "first_close": 1852,
-      "vs_offer_pct": -6.9,
+      "vs_offer_pct": -6.8,
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2354",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2343",
@@ -539,16 +539,16 @@
       "limit_min": 14000,
       "limit_max": 17000,
       "listed": true,
-      "current_price": 105200,
-      "prev_day_pct": 4.26,
+      "current_price": 109500,
+      "prev_day_pct": 4.09,
       "open_price": 40150,
       "open_vs_offer_pct": 143.33,
       "first_close": 56000,
-      "vs_offer_pct": 537.58,
+      "vs_offer_pct": 563.64,
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2343",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2357",
@@ -572,16 +572,16 @@
       "limit_min": 52000,
       "limit_max": 62000,
       "listed": true,
-      "current_price": 1884,
-      "prev_day_pct": -0.05,
+      "current_price": 1888,
+      "prev_day_pct": 0.21,
       "open_price": 2400,
       "open_vs_offer_pct": 20.0,
       "first_close": 1872,
-      "vs_offer_pct": -5.8,
+      "vs_offer_pct": -5.6,
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2357",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2352",
@@ -605,16 +605,16 @@
       "limit_min": null,
       "limit_max": null,
       "listed": true,
-      "current_price": 7290,
-      "prev_day_pct": 2.39,
+      "current_price": 7510,
+      "prev_day_pct": 3.02,
       "open_price": 14050,
       "open_vs_offer_pct": -26.05,
       "first_close": 13690,
-      "vs_offer_pct": -61.63,
+      "vs_offer_pct": -60.47,
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2352",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2321",
@@ -638,16 +638,16 @@
       "limit_min": 25000,
       "limit_max": 30000,
       "listed": true,
-      "current_price": 9000,
-      "prev_day_pct": 27.3,
+      "current_price": 9500,
+      "prev_day_pct": 5.56,
       "open_price": 5930,
       "open_vs_offer_pct": -15.29,
       "first_close": 4230,
-      "vs_offer_pct": 28.57,
+      "vs_offer_pct": 35.71,
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2321",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2334",
@@ -671,16 +671,16 @@
       "limit_min": 50000,
       "limit_max": 65000,
       "listed": true,
-      "current_price": 7470,
-      "prev_day_pct": -2.35,
+      "current_price": 7630,
+      "prev_day_pct": 2.14,
       "open_price": 10130,
       "open_vs_offer_pct": 77.72,
       "first_close": 6050,
-      "vs_offer_pct": 31.05,
+      "vs_offer_pct": 33.86,
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2334",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2331",
@@ -704,16 +704,16 @@
       "limit_min": 20000,
       "limit_max": 24000,
       "listed": true,
-      "current_price": 26800,
-      "prev_day_pct": 5.93,
+      "current_price": 30300,
+      "prev_day_pct": 13.06,
       "open_price": 15100,
       "open_vs_offer_pct": -14.2,
       "first_close": 13320,
-      "vs_offer_pct": 52.27,
+      "vs_offer_pct": 72.16,
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2331",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2338",
@@ -737,16 +737,16 @@
       "limit_min": 9000,
       "limit_max": 11000,
       "listed": true,
-      "current_price": 6950,
-      "prev_day_pct": 0.29,
+      "current_price": 7580,
+      "prev_day_pct": 9.06,
       "open_price": 31000,
       "open_vs_offer_pct": 158.33,
       "first_close": 18170,
-      "vs_offer_pct": -42.08,
+      "vs_offer_pct": -36.83,
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2338",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2342",
@@ -770,16 +770,16 @@
       "limit_min": 19000,
       "limit_max": 23000,
       "listed": true,
-      "current_price": 8020,
-      "prev_day_pct": -3.84,
+      "current_price": 8490,
+      "prev_day_pct": 5.86,
       "open_price": 16170,
       "open_vs_offer_pct": 47.0,
       "first_close": 9200,
-      "vs_offer_pct": -27.09,
+      "vs_offer_pct": -22.82,
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2342",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2336",
@@ -803,16 +803,16 @@
       "limit_min": 20000,
       "limit_max": 25000,
       "listed": true,
-      "current_price": 5340,
-      "prev_day_pct": -1.84,
+      "current_price": 6300,
+      "prev_day_pct": 17.98,
       "open_price": 7620,
       "open_vs_offer_pct": -4.75,
       "first_close": 4810,
-      "vs_offer_pct": -33.25,
+      "vs_offer_pct": -21.25,
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2336",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2325",
@@ -845,7 +845,7 @@
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2325",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2339",
@@ -869,16 +869,16 @@
       "limit_min": 12500,
       "limit_max": 15000,
       "listed": true,
-      "current_price": 20900,
-      "prev_day_pct": -1.65,
+      "current_price": 21800,
+      "prev_day_pct": 4.31,
       "open_price": 51100,
       "open_vs_offer_pct": 92.83,
       "first_close": 29400,
-      "vs_offer_pct": -21.13,
+      "vs_offer_pct": -17.74,
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2339",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2329",
@@ -902,16 +902,16 @@
       "limit_min": 125000,
       "limit_max": 150000,
       "listed": true,
-      "current_price": 1873,
-      "prev_day_pct": -0.11,
+      "current_price": 1872,
+      "prev_day_pct": -0.05,
       "open_price": 2580,
       "open_vs_offer_pct": 29.0,
       "first_close": 1861,
-      "vs_offer_pct": -6.35,
+      "vs_offer_pct": -6.4,
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2329",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2332",
@@ -935,16 +935,16 @@
       "limit_min": 18000,
       "limit_max": 22000,
       "listed": true,
-      "current_price": 3600,
-      "prev_day_pct": 0.28,
+      "current_price": 3830,
+      "prev_day_pct": 6.39,
       "open_price": 15890,
       "open_vs_offer_pct": 28.15,
       "first_close": 9940,
-      "vs_offer_pct": -70.97,
+      "vs_offer_pct": -69.11,
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2332",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2335",
@@ -968,16 +968,16 @@
       "limit_min": 18000,
       "limit_max": 21800,
       "listed": true,
-      "current_price": 18910,
-      "prev_day_pct": 7.44,
+      "current_price": 19090,
+      "prev_day_pct": 0.95,
       "open_price": 19000,
       "open_vs_offer_pct": 0.0,
       "first_close": 14170,
-      "vs_offer_pct": -0.47,
+      "vs_offer_pct": 0.47,
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2335",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     },
     {
       "id": "2333",
@@ -1010,7 +1010,7 @@
       "source": "38커뮤니케이션",
       "detail_url": "https://www.38.co.kr/html/fund/?o=v&no=2333",
       "detail_status": "ok",
-      "fetched_at": "2026-12-29T13:03:32+09:00"
+      "fetched_at": "2026-12-30T11:18:51+09:00"
     }
   ]
 }
