@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T11:18:49+09:00",
-  "updated_date": "2026-12-30",
+  "updated_at": "2026-12-31T11:00:38+09:00",
+  "updated_date": "2026-12-31",
   "source": "Yahoo Finance Chart API (v8) — 최신 종가 · 최근 12개월 배당 지급 이력",
   "yield_basis": "최근 12개월 주당 배당금 합계 ÷ 최신 종가 × 100 (세전, 기준일 현재)",
   "monthly_estimate_basis": "1,000만 원 투자 시 예상 월배당(세후) = 10,000,000 × 배당수익률 × (1 − 세율) ÷ 12, 국내 15.4% / 미국 15% 원천징수 가정",
@@ -21,10 +21,10 @@
       "market_label": "미국",
       "category": "미국 배당성장 ETF",
       "popularity_rank": 1,
-      "price": 34.97,
-      "price_date": "2026-12-29",
+      "price": 34.71,
+      "price_date": "2026-12-30",
       "currency": "USD",
-      "dividend_yield": 3.02,
+      "dividend_yield": 3.05,
       "annual_dividend": 1.057,
       "payouts_ttm": 4,
       "frequency": 4,
@@ -35,7 +35,7 @@
       "exchange": "NYSEArca",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-30T11:18:49+09:00"
+      "fetched_at": "2026-12-31T11:00:38+09:00"
     },
     {
       "symbol": "O",
@@ -45,10 +45,10 @@
       "market_label": "미국",
       "category": "월배당 리츠",
       "popularity_rank": 2,
-      "price": 59.71,
-      "price_date": "2026-12-29",
+      "price": 58.91,
+      "price_date": "2026-12-30",
       "currency": "USD",
-      "dividend_yield": 5.45,
+      "dividend_yield": 5.52,
       "annual_dividend": 3.254,
       "payouts_ttm": 12,
       "frequency": 12,
@@ -59,7 +59,7 @@
       "exchange": "NYSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-30T11:18:49+09:00"
+      "fetched_at": "2026-12-31T11:00:38+09:00"
     },
     {
       "symbol": "JEPI",
@@ -69,10 +69,10 @@
       "market_label": "미국",
       "category": "커버드콜 ETF",
       "popularity_rank": 3,
-      "price": 57.13,
-      "price_date": "2026-12-29",
+      "price": 56.71,
+      "price_date": "2026-12-30",
       "currency": "USD",
-      "dividend_yield": 8.06,
+      "dividend_yield": 8.11,
       "annual_dividend": 4.602,
       "payouts_ttm": 12,
       "frequency": 12,
@@ -83,7 +83,7 @@
       "exchange": "NYSEArca",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-30T11:18:49+09:00"
+      "fetched_at": "2026-12-31T11:00:38+09:00"
     },
     {
       "symbol": "JEPQ",
@@ -93,10 +93,10 @@
       "market_label": "미국",
       "category": "커버드콜 ETF",
       "popularity_rank": 4,
-      "price": 55.42,
-      "price_date": "2026-12-29",
+      "price": 55.15,
+      "price_date": "2026-12-30",
       "currency": "USD",
-      "dividend_yield": 12.7,
+      "dividend_yield": 12.76,
       "annual_dividend": 7.037,
       "payouts_ttm": 12,
       "frequency": 12,
@@ -107,7 +107,7 @@
       "exchange": "NasdaqGM",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-30T11:18:49+09:00"
+      "fetched_at": "2026-12-31T11:00:38+09:00"
     },
     {
       "symbol": "TLT",
@@ -117,10 +117,10 @@
       "market_label": "미국",
       "category": "장기 국채 ETF",
       "popularity_rank": 5,
-      "price": 79.45,
-      "price_date": "2026-12-29",
+      "price": 79.17,
+      "price_date": "2026-12-30",
       "currency": "USD",
-      "dividend_yield": 4.91,
+      "dividend_yield": 4.92,
       "annual_dividend": 3.898,
       "payouts_ttm": 12,
       "frequency": 12,
@@ -131,7 +131,7 @@
       "exchange": "NasdaqGM",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-30T11:18:49+09:00"
+      "fetched_at": "2026-12-31T11:00:38+09:00"
     },
     {
       "symbol": "KO",
@@ -141,10 +141,10 @@
       "market_label": "미국",
       "category": "미국 배당주",
       "popularity_rank": 6,
-      "price": 94.7,
-      "price_date": "2026-12-29",
+      "price": 94.11,
+      "price_date": "2026-12-30",
       "currency": "USD",
-      "dividend_yield": 2.24,
+      "dividend_yield": 2.25,
       "annual_dividend": 2.12,
       "payouts_ttm": 4,
       "frequency": 4,
@@ -155,7 +155,7 @@
       "exchange": "NYSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-30T11:18:49+09:00"
+      "fetched_at": "2026-12-31T11:00:38+09:00"
     },
     {
       "symbol": "005930.KS",
@@ -179,7 +179,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-30T11:18:49+09:00"
+      "fetched_at": "2026-12-31T11:00:38+09:00"
     },
     {
       "symbol": "105560.KS",
@@ -189,10 +189,10 @@
       "market_label": "국내",
       "category": "금융지주",
       "popularity_rank": 8,
-      "price": 144100.0,
+      "price": 142400.0,
       "price_date": "2026-12-30",
       "currency": "KRW",
-      "dividend_yield": 3.52,
+      "dividend_yield": 3.56,
       "annual_dividend": 5070.0,
       "payouts_ttm": 4,
       "frequency": 4,
@@ -203,7 +203,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-30T11:18:49+09:00"
+      "fetched_at": "2026-12-31T11:00:38+09:00"
     },
     {
       "symbol": "086790.KS",
@@ -213,10 +213,10 @@
       "market_label": "국내",
       "category": "금융지주",
       "popularity_rank": 9,
-      "price": 114700.0,
+      "price": 113800.0,
       "price_date": "2026-12-30",
       "currency": "KRW",
-      "dividend_yield": 4.21,
+      "dividend_yield": 4.25,
       "annual_dividend": 4831.0,
       "payouts_ttm": 4,
       "frequency": 4,
@@ -227,7 +227,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-30T11:18:49+09:00"
+      "fetched_at": "2026-12-31T11:00:38+09:00"
     },
     {
       "symbol": "055550.KS",
@@ -237,10 +237,10 @@
       "market_label": "국내",
       "category": "금융지주",
       "popularity_rank": 10,
-      "price": 87200.0,
+      "price": 86500.0,
       "price_date": "2026-12-30",
       "currency": "KRW",
-      "dividend_yield": 3.56,
+      "dividend_yield": 3.58,
       "annual_dividend": 3100.0,
       "payouts_ttm": 4,
       "frequency": 4,
@@ -251,7 +251,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-30T11:18:49+09:00"
+      "fetched_at": "2026-12-31T11:00:38+09:00"
     },
     {
       "symbol": "316140.KS",
@@ -261,10 +261,10 @@
       "market_label": "국내",
       "category": "금융지주",
       "popularity_rank": 11,
-      "price": 30450.0,
+      "price": 30000.0,
       "price_date": "2026-12-30",
       "currency": "KRW",
-      "dividend_yield": 4.66,
+      "dividend_yield": 4.73,
       "annual_dividend": 1420.0,
       "payouts_ttm": 4,
       "frequency": 4,
@@ -275,7 +275,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-30T11:18:49+09:00"
+      "fetched_at": "2026-12-31T11:00:38+09:00"
     },
     {
       "symbol": "017670.KS",
@@ -285,10 +285,10 @@
       "market_label": "국내",
       "category": "통신",
       "popularity_rank": 12,
-      "price": 75100.0,
+      "price": 74500.0,
       "price_date": "2026-12-30",
       "currency": "KRW",
-      "dividend_yield": 3.32,
+      "dividend_yield": 3.34,
       "annual_dividend": 2490.0,
       "payouts_ttm": 3,
       "frequency": 4,
@@ -299,7 +299,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-30T11:18:49+09:00"
+      "fetched_at": "2026-12-31T11:00:38+09:00"
     },
     {
       "symbol": "032640.KS",
@@ -309,7 +309,7 @@
       "market_label": "국내",
       "category": "통신",
       "popularity_rank": 13,
-      "price": 14940.0,
+      "price": 14960.0,
       "price_date": "2026-12-30",
       "currency": "KRW",
       "dividend_yield": 4.55,
@@ -323,7 +323,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-30T11:18:49+09:00"
+      "fetched_at": "2026-12-31T11:00:38+09:00"
     },
     {
       "symbol": "088980.KS",
@@ -347,7 +347,7 @@
       "exchange": "KSE",
       "status": "ok",
       "stale_reason": null,
-      "fetched_at": "2026-12-30T11:18:49+09:00"
+      "fetched_at": "2026-12-31T11:00:38+09:00"
     }
   ]
 }
